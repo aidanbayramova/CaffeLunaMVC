@@ -1,0 +1,21 @@
+﻿@section css {
+    <link rel="stylesheet" href="~/assets/css/reservation/reservation.css">
+}
+
+<main>
+    <!-- Page Header Start -->
+    @await Component.InvokeAsync("ReservationBanner")
+    <!-- Page Header End -->
+    <!-- Scrolling Ticker Section Start -->
+    @await Component.InvokeAsync("Scrolling")
+    <!-- Scrolling Ticker Section End -->
+    <!--  reservation Section start -->
+    @await Component.InvokeAsync("Reservation")
+    <!--  reservation Section end -->
+
+</main>
+
+
+@section Scripts {
+    <script src="~/assets/js/reservation/reservation.js"></script>
+}

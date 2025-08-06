@@ -1,0 +1,39 @@
+2025-07-07 02:05:35.308 -08:00 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-07-07 02:05:35.377 -08:00 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-07-07 02:05:35.393 -08:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2025-07-07 02:06:02.711 -08:00 [INF] Executed DbCommand (56ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2025-07-07 02:06:02.875 -08:00 [INF] Executed DbCommand (32ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2025-07-07 02:06:02.885 -08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2025-07-07 02:06:03.080 -08:00 [INF] User profile is available. Using 'C:\Users\ACER\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-07 02:06:03.402 -08:00 [INF] Executed DbCommand (7ms) [Parameters=[@__twoHoursAgo_0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[CreateDate], [c].[Email], [c].[FirstName], [c].[IsReplied], [c].[LastName], [c].[Message], [c].[Phone], [c].[Reply], [c].[ReplyDate]
+FROM [ContactMessages] AS [c]
+WHERE [c].[IsReplied] = CAST(1 AS bit) AND [c].[ReplyDate] IS NOT NULL AND [c].[ReplyDate] <= @__twoHoursAgo_0
+2025-07-07 02:06:03.414 -08:00 [INF] Contact message cleanup completed at: "2025-07-07T02:06:03.4119838-08:00"
+2025-07-07 02:06:03.435 -08:00 [INF] Executed DbCommand (12ms) [Parameters=[@__oneHourAgo_0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[CreateDate], [r].[Date], [r].[Email], [r].[Fullname], [r].[GuestCount], [r].[Phone], [r].[Status], [r].[TableId], [r].[TimeFrom], [r].[TimeTo]
+FROM [Reservations] AS [r]
+WHERE [r].[Status] = 2 AND [r].[CreateDate] <= @__oneHourAgo_0
+2025-07-07 02:06:03.455 -08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__now_Date_0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[CreateDate], [r].[Date], [r].[Email], [r].[Fullname], [r].[GuestCount], [r].[Phone], [r].[Status], [r].[TableId], [r].[TimeFrom], [r].[TimeTo]
+FROM [Reservations] AS [r]
+WHERE [r].[Status] = 1 AND [r].[Date] < @__now_Date_0
+2025-07-07 02:06:03.524 -08:00 [INF] Now listening on: https://localhost:7117
+2025-07-07 02:06:03.528 -08:00 [INF] Now listening on: http://localhost:5005
+2025-07-07 02:06:03.566 -08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-07 02:06:03.571 -08:00 [INF] Hosting environment: Development
+2025-07-07 02:06:03.574 -08:00 [INF] Content root path: C:\Users\ACER\Desktop\Salammmmm\Additional-functionality\FinalProject.MVC\FinalProjectMvc\FinalProjectMvc

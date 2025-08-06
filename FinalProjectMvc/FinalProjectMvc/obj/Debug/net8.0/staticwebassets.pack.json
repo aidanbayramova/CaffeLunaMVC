@@ -1,0 +1,2193 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FinalProjectMvc.bundle.scp.css",
+      "PackagePath": "staticwebassets\\FinalProjectMvc.2kjegbkxwd.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\400\\400.css",
+      "PackagePath": "staticwebassets\\assets\\css\\400\\400.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\401\\401.css",
+      "PackagePath": "staticwebassets\\assets\\css\\401\\401.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\404\\404.css",
+      "PackagePath": "staticwebassets\\assets\\css\\404\\404.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\Basket\\basket.css",
+      "PackagePath": "staticwebassets\\assets\\css\\Basket\\basket.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\about\\about.css",
+      "PackagePath": "staticwebassets\\assets\\css\\about\\about.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\blog\\blog.css",
+      "PackagePath": "staticwebassets\\assets\\css\\blog\\blog.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\blogdetail\\blogdetail.css",
+      "PackagePath": "staticwebassets\\assets\\css\\blogdetail\\blogdetail.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\common\\animate.css",
+      "PackagePath": "staticwebassets\\assets\\css\\common\\animate.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\common\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\assets\\css\\common\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\common\\magnific-popup.css",
+      "PackagePath": "staticwebassets\\assets\\css\\common\\magnific-popup.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\common\\mousecursor.css",
+      "PackagePath": "staticwebassets\\assets\\css\\common\\mousecursor.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\common\\slicknav.min.css",
+      "PackagePath": "staticwebassets\\assets\\css\\common\\slicknav.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\common\\swiper-bundle.min.css",
+      "PackagePath": "staticwebassets\\assets\\css\\common\\swiper-bundle.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\contact\\contact.css",
+      "PackagePath": "staticwebassets\\assets\\css\\contact\\contact.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\dasboard\\dasboard.css",
+      "PackagePath": "staticwebassets\\assets\\css\\dasboard\\dasboard.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\faqs\\faqs.css",
+      "PackagePath": "staticwebassets\\assets\\css\\faqs\\faqs.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\home\\home.css",
+      "PackagePath": "staticwebassets\\assets\\css\\home\\home.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\menu\\menu.css",
+      "PackagePath": "staticwebassets\\assets\\css\\menu\\menu.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\pagination.css",
+      "PackagePath": "staticwebassets\\assets\\css\\pagination.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\quiz\\quiz.css",
+      "PackagePath": "staticwebassets\\assets\\css\\quiz\\quiz.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\reservation\\reservation.css",
+      "PackagePath": "staticwebassets\\assets\\css\\reservation\\reservation.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\css\\team\\team.css",
+      "PackagePath": "staticwebassets\\assets\\css\\team\\team.css"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\404.png",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\404.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\AYDAN.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\AYDAN.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Caprese Sandwich.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Caprese Sandwich.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Cold Brew.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Cold Brew.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Gelato.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Gelato.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Giorgio Milos.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Giorgio Milos.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Iced Americano.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Iced Americano.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Iced Caramel Macchiato.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Iced Caramel Macchiato.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Iced Mocha.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Iced Mocha.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\MANAGER3.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\MANAGER3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Macchiato.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Macchiato.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Mocha.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Mocha.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Quiche.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Quiche.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Ricotta Cheesecake.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Ricotta Cheesecake.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\SDRFTY.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\SDRFTY.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Screenshot 2025-05-19 081741.png",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Screenshot 2025-05-19 081741.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Tisane.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Tisane.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Waffle.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Waffle.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\Zabaglione.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\Zabaglione.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\a1.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\a1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\a2.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\a2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\a3.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\a3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\a33.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\a33.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\a4.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\a4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\a5.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\a5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\a55.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\a55.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\a6.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\a6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\aaa.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\aaa.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\adam.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\adam.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\adam2.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\adam2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\adam3.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\adam3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\adam4.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\adam4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\address.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\address.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\americano.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\americano.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\asdfghjk.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\asdfghjk.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\assa.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\assa.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\asterisk-icon.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\asterisk-icon.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\avacado.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\avacado.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\background  necese.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\background  necese.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\backgrounddd.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\backgrounddd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\backkkk.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\backkkk.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\bdc4dcd1-78ce-4edf-991c-2ebef52b9937.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\bdc4dcd1-78ce-4edf-991c-2ebef52b9937.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\blue.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\blue.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\bruschetta.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\bruschetta.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\celebrate.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\celebrate.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\chef.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\chef.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\chefss.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\chefss.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\clock.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\clock.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\club sandwiche.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\club sandwiche.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\club.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\club.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\clubbb.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\clubbb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\coffee deneleri.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\coffee deneleri.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\coffeshop.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\coffeshop.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\coffeshop1234.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\coffeshop1234.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\d9d51af4fbf8f0e78bbca1a7fbb860f1.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\d9d51af4fbf8f0e78bbca1a7fbb860f1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\dadaas.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\dadaas.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\dd.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\dd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\ddd.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\ddd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\deneler.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\deneler.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\dessert.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\dessert.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\espresso.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\espresso.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\f.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\favicon-16x16.png",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\favicon-16x16.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\fet.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\fet.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\ff.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\ff.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\footer-bg-image.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\footer-bg-image.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\footer.looggoooo.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\footer.looggoooo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\frees.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\frees.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\g.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\g.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\gf.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\gf.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\h.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\h.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\header-sidebar-btn.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\header-sidebar-btn.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\helloo.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\helloo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\hero-bg-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\hero-bg-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\hero-bg.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\hero-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\hetttetetete.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\hetttetetete.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\hhh.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\hhh.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\hhhhhhhhhhh.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\hhhhhhhhhhh.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\hk.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\hk.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\hot coffee back.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\hot coffee back.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\hottt.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\hottt.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\hotttttttt.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\hotttttttt.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\howww.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\howww.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\icead latte.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\icead latte.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\iceddd.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\iceddd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\icon-location-accent.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\icon-location-accent.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\icon-location.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\icon-location.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\icon-mail-accent (1).svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\icon-mail-accent (1).svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\icon-mail-accent.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\icon-mail-accent.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\icon-mail.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\icon-mail.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\icon-phone-accent.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\icon-phone-accent.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\icon-phone.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\icon-phone.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\icon-story-1.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\icon-story-1.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\icon-story-2.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\icon-story-2.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\icon-story-3.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\icon-story-3.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\image.png",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\image.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\interactive-process-image-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\interactive-process-image-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\interactive-process-image-4 (1).jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\interactive-process-image-4 (1).jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\intro 4.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\intro 4.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\intro1.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\intro1.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\intro2.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\intro2.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\italian chefs.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\italian chefs.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\j.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\j.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\ji.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\ji.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\jj.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\jj.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\kk.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\kk.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\kofe.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\kofe.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\kofee.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\kofee.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\krivetka.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\krivetka.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\lalal.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\lalal.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\latte.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\latte.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\lemonad.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\lemonad.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\ll.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\ll.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\loader (1).svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\loader (1).svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\logo.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\logo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\manager.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\manager.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\manager2.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\manager2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\managerr.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\managerr.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\milkshake.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\milkshake.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\nenene.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\nenene.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\phone.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\phone.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\qqqq.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\qqqq.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\qr.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\qr.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\rrrrrrrrrrrrr.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\rrrrrrrrrrrrr.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\salam.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\salam.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\salamamamamama.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\salamamamamama.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\salammm.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\salammm.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\salamqwertyuiop.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\salamqwertyuiop.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\sandwich.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\sandwich.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\sasa.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\sasa.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\sfegdrft.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\sfegdrft.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\ssss.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\ssss.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\sssssss.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\sssssss.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\tiramisu.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\tiramisu.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\tomatoo.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\tomatoo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\common\\uiuiuiu.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\common\\uiuiuiu.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\all menyu.png",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\all menyu.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\all.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\all.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\customer.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\customer.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\customer2.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\customer2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\favicon-32x32.png",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\favicon-32x32.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\icon-about-body-item-1.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\icon-about-body-item-1.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\icon-about-body-item-2.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\icon-about-body-item-2.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\icon-sub-heading.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\icon-sub-heading.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\icon-why-choose-2.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\icon-why-choose-2.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\sadada.png",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\sadada.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\why 2.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\why 2.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\why 3.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\why 3.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\why 4.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\why 4.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\why 5.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\why 5.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\images\\home\\why 6.svg",
+      "PackagePath": "staticwebassets\\assets\\images\\home\\why 6.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\404\\404.js",
+      "PackagePath": "staticwebassets\\assets\\js\\404\\404.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\about\\about.js",
+      "PackagePath": "staticwebassets\\assets\\js\\about\\about.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\basket\\basket.js",
+      "PackagePath": "staticwebassets\\assets\\js\\basket\\basket.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\basket\\cart.js",
+      "PackagePath": "staticwebassets\\assets\\js\\basket\\cart.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\basket\\shopbasket.js",
+      "PackagePath": "staticwebassets\\assets\\js\\basket\\shopbasket.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\blog\\blog.js",
+      "PackagePath": "staticwebassets\\assets\\js\\blog\\blog.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\blogdetail\\blogdetail.js",
+      "PackagePath": "staticwebassets\\assets\\js\\blogdetail\\blogdetail.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\ScrollTrigger.min.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\ScrollTrigger.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\SmoothScroll.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\SmoothScroll.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\SplitText.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\SplitText.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\gsap.min.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\gsap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\isotope.min.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\isotope.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\jquery-3.7.1.min.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\jquery-3.7.1.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\jquery.counterup.min.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\jquery.counterup.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\jquery.magnific-popup.min copy.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\jquery.magnific-popup.min copy.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\jquery.magnific-popup.min.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\jquery.magnific-popup.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\jquery.mb.YTPlayer.min.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\jquery.mb.YTPlayer.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\jquery.slicknav.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\jquery.slicknav.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\jquery.waypoints.min.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\jquery.waypoints.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\magiccursor.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\magiccursor.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\parallaxie.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\parallaxie.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\swiper-bundle.min.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\swiper-bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\validator.min.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\validator.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\common\\wow.min.js",
+      "PackagePath": "staticwebassets\\assets\\js\\common\\wow.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\contact\\contact.js",
+      "PackagePath": "staticwebassets\\assets\\js\\contact\\contact.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\customer.js",
+      "PackagePath": "staticwebassets\\assets\\js\\customer.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\faqs\\faq.js",
+      "PackagePath": "staticwebassets\\assets\\js\\faqs\\faq.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\home\\home.js",
+      "PackagePath": "staticwebassets\\assets\\js\\home\\home.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\menu\\menu.js",
+      "PackagePath": "staticwebassets\\assets\\js\\menu\\menu.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\pagination.js",
+      "PackagePath": "staticwebassets\\assets\\js\\pagination.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\reservation\\reservation.js",
+      "PackagePath": "staticwebassets\\assets\\js\\reservation\\reservation.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\js\\team\\team.js",
+      "PackagePath": "staticwebassets\\assets\\js\\team\\team.js"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\videos\\25df5c63-d092-4e37-929a-c42d880b4ca7.mp4",
+      "PackagePath": "staticwebassets\\assets\\videos\\25df5c63-d092-4e37-929a-c42d880b4ca7.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\videos\\778abbdd-b55e-4356-9d63-df8ad2a27cf2.mp4",
+      "PackagePath": "staticwebassets\\assets\\videos\\778abbdd-b55e-4356-9d63-df8ad2a27cf2.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\videos\\WhatsApp Video 2025-05-20 at 06.56.31.mp4",
+      "PackagePath": "staticwebassets\\assets\\videos\\WhatsApp Video 2025-05-20 at 06.56.31.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\assets\\videos\\WhatsApp Video 2025-05-21 at 06.26.16.mp4",
+      "PackagePath": "staticwebassets\\assets\\videos\\WhatsApp Video 2025-05-21 at 06.26.16.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\img\\2e3262e4-f6f5-437f-a476-98255edc3c6b.jpg",
+      "PackagePath": "staticwebassets\\img\\2e3262e4-f6f5-437f-a476-98255edc3c6b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\sends\\register.html",
+      "PackagePath": "staticwebassets\\sends\\register.html"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\sends\\reset.html",
+      "PackagePath": "staticwebassets\\sends\\reset.html"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\0a4ec5cf-77b9-462b-a9d0-590e5b70888d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\0a4ec5cf-77b9-462b-a9d0-590e5b70888d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\183d25b7-98bb-480f-98c6-f4b4448e13e9.jpg",
+      "PackagePath": "staticwebassets\\uploads\\183d25b7-98bb-480f-98c6-f4b4448e13e9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\29e55e7e-76d5-48ab-966f-44012c46b3e8.jpg",
+      "PackagePath": "staticwebassets\\uploads\\29e55e7e-76d5-48ab-966f-44012c46b3e8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\4c1598fe-b7bb-48dc-9009-e201ebf85b7b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\4c1598fe-b7bb-48dc-9009-e201ebf85b7b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\56004adf-578d-4086-8982-f707ebe18ebc.jpg",
+      "PackagePath": "staticwebassets\\uploads\\56004adf-578d-4086-8982-f707ebe18ebc.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\8ad13502-1cc2-4347-a40a-015c830e956f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8ad13502-1cc2-4347-a40a-015c830e956f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\aboutbanner\\0f47bd33-d86e-42b2-8ff7-faf3115ec606.jpg",
+      "PackagePath": "staticwebassets\\uploads\\aboutbanner\\0f47bd33-d86e-42b2-8ff7-faf3115ec606.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\0cbc3c47-b3e0-4556-a1d3-ec232074786c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\0cbc3c47-b3e0-4556-a1d3-ec232074786c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\21fb4076-cdfb-438d-964c-a16b192314d4.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\21fb4076-cdfb-438d-964c-a16b192314d4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\22780807-1c44-4e2e-b64b-e1d1e874ca51.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\22780807-1c44-4e2e-b64b-e1d1e874ca51.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\3f09a091-5f0f-4917-81a4-c5159c15bf55.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\3f09a091-5f0f-4917-81a4-c5159c15bf55.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\51bade22-409e-44e1-b64e-f5343572f671.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\51bade22-409e-44e1-b64e-f5343572f671.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\53af0f89-5c8b-4f36-a8a8-5c3d4246f133.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\53af0f89-5c8b-4f36-a8a8-5c3d4246f133.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\9b2a3f08-b6a1-4ba5-bb94-4af367fcf213.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\9b2a3f08-b6a1-4ba5-bb94-4af367fcf213.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\a010a3f2-915e-4631-8310-485330960c39.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\a010a3f2-915e-4631-8310-485330960c39.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\d696fb40-949d-4e30-bc21-fdd37a4e8a9f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\d696fb40-949d-4e30-bc21-fdd37a4e8a9f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\f7297e74-8ebf-462f-ac45-04dae665368b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\f7297e74-8ebf-462f-ac45-04dae665368b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\inek - Copy_505ff5f7-9f61-4c42-a4e7-2c4804ceeeef.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\inek - Copy_505ff5f7-9f61-4c42-a4e7-2c4804ceeeef.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\inek - Copy_90d2e2b8-59bd-4b68-83ea-76dc1dd92411.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\inek - Copy_90d2e2b8-59bd-4b68-83ea-76dc1dd92411.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\inek_0ef2f937-b3e3-42b2-a163-c90f10585e72.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\inek_0ef2f937-b3e3-42b2-a163-c90f10585e72.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\inek_7554efbb-26ee-4f72-ac3b-05a229013638.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\inek_7554efbb-26ee-4f72-ac3b-05a229013638.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approach\\inek_ac13f120-5ce5-4053-8501-bc4c25367aca.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approach\\inek_ac13f120-5ce5-4053-8501-bc4c25367aca.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\16617044-e65b-465a-a8b2-98ab3d2b7e54.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\16617044-e65b-465a-a8b2-98ab3d2b7e54.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\2e71fa01-5da0-4868-badb-3c9d6ccf7ed5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\2e71fa01-5da0-4868-badb-3c9d6ccf7ed5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\357a1f9b-7b65-41ea-b4fe-8231be11b91e.svg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\357a1f9b-7b65-41ea-b4fe-8231be11b91e.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\415084d3-06b2-4484-9374-016b7c667349.svg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\415084d3-06b2-4484-9374-016b7c667349.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\59e15dbc-5867-4a5f-abde-01efaa2662af.svg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\59e15dbc-5867-4a5f-abde-01efaa2662af.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\61a04664-d6d7-4777-ac21-9cedad37a066.svg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\61a04664-d6d7-4777-ac21-9cedad37a066.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\862ae3f2-a43c-4020-a0a1-40e3ea6ca7d3.svg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\862ae3f2-a43c-4020-a0a1-40e3ea6ca7d3.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\b2c45dc7-ad90-4b2d-985a-c74f429edd43.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\b2c45dc7-ad90-4b2d-985a-c74f429edd43.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\c3eb23a4-9542-471a-aa22-0eb7b3fcae45.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\c3eb23a4-9542-471a-aa22-0eb7b3fcae45.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\d0887b00-0122-4b26-8719-d88be82b3dde.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\d0887b00-0122-4b26-8719-d88be82b3dde.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\d1bf91ba-86a7-4b9e-aae8-3db2e1e2df2b.svg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\d1bf91ba-86a7-4b9e-aae8-3db2e1e2df2b.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\e0723add-ae3e-4d50-950d-cf348b6c3176.svg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\e0723add-ae3e-4d50-950d-cf348b6c3176.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\eadfaa47-610d-436a-a7cc-81e10e795007.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\eadfaa47-610d-436a-a7cc-81e10e795007.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\approachicons\\f9b371c4-ae24-41be-89b1-8ac8b3afa9ee.jpg",
+      "PackagePath": "staticwebassets\\uploads\\approachicons\\f9b371c4-ae24-41be-89b1-8ac8b3afa9ee.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\b66b91fa-d414-4397-a15d-d4a27d111995.jpg",
+      "PackagePath": "staticwebassets\\uploads\\b66b91fa-d414-4397-a15d-d4a27d111995.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogbanner\\546e0261-d31c-416e-b615-92e7afb88ec1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogbanner\\546e0261-d31c-416e-b615-92e7afb88ec1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogdetailbanner\\7b2c9276-e7a5-480b-af64-631199b977e8.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogdetailbanner\\7b2c9276-e7a5-480b-af64-631199b977e8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\0c7eba94-6742-461d-90b6-06f6e3d6d7af.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\0c7eba94-6742-461d-90b6-06f6e3d6d7af.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\34d1ae6b-eabc-4175-b631-32ece3358c5f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\34d1ae6b-eabc-4175-b631-32ece3358c5f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\36d22742-1f74-4b58-ac64-8c0e6d89007c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\36d22742-1f74-4b58-ac64-8c0e6d89007c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\45eb6ede-e10d-447b-97a6-faa6c4061d3c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\45eb6ede-e10d-447b-97a6-faa6c4061d3c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\4d1db5e2-aa84-4fe1-98e1-bd352fbfd5a2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\4d1db5e2-aa84-4fe1-98e1-bd352fbfd5a2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\60a9067f-880c-40ac-8332-3190e9d683db.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\60a9067f-880c-40ac-8332-3190e9d683db.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\7dc37f29-77dc-482a-8421-c3215088e0f7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\7dc37f29-77dc-482a-8421-c3215088e0f7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\a4bc3d88-274c-406a-86a9-2db69ee41434.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\a4bc3d88-274c-406a-86a9-2db69ee41434.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\b486ab84-ec95-42ef-a1fd-e370c047caea.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\b486ab84-ec95-42ef-a1fd-e370c047caea.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\c1e15834-db12-421a-bf2b-1ba54e6f6d4a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\c1e15834-db12-421a-bf2b-1ba54e6f6d4a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\cc317938-8c20-433c-84d1-19f8d147f83e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\cc317938-8c20-433c-84d1-19f8d147f83e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\blogs\\f298ee2c-6df0-4f19-a179-2f9eb6525520.jpg",
+      "PackagePath": "staticwebassets\\uploads\\blogs\\f298ee2c-6df0-4f19-a179-2f9eb6525520.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\c214cd3a-e3d7-4154-84aa-415daa229e25.jpg",
+      "PackagePath": "staticwebassets\\uploads\\c214cd3a-e3d7-4154-84aa-415daa229e25.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\catalogs\\6cc42597-530d-4ccc-812e-04abc0c4bb58.jpg",
+      "PackagePath": "staticwebassets\\uploads\\catalogs\\6cc42597-530d-4ccc-812e-04abc0c4bb58.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\catalogs\\79a0e3d6-880d-4022-bb97-2d7097c6d9ed.jpg",
+      "PackagePath": "staticwebassets\\uploads\\catalogs\\79a0e3d6-880d-4022-bb97-2d7097c6d9ed.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\catalogs\\c915415e-9fe2-461b-8755-b2cf661fea5e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\catalogs\\c915415e-9fe2-461b-8755-b2cf661fea5e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\catalogs\\e32d62fd-2518-47a1-91ed-992f431a89df.jpg",
+      "PackagePath": "staticwebassets\\uploads\\catalogs\\e32d62fd-2518-47a1-91ed-992f431a89df.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\category\\4623329c-3c71-4409-82d3-3eb27cc3514c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\category\\4623329c-3c71-4409-82d3-3eb27cc3514c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\category\\50282b75-6c1c-4b57-8d71-fa98a2db2027.jpg",
+      "PackagePath": "staticwebassets\\uploads\\category\\50282b75-6c1c-4b57-8d71-fa98a2db2027.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\category\\9093f976-5413-46fe-ad61-096fd60a6211.jpg",
+      "PackagePath": "staticwebassets\\uploads\\category\\9093f976-5413-46fe-ad61-096fd60a6211.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\category\\94916f77-806b-4a38-accd-2d8416c3d31e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\category\\94916f77-806b-4a38-accd-2d8416c3d31e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\category\\dd20e31f-ad93-40d0-ba14-c6ac985da6ee.jpg",
+      "PackagePath": "staticwebassets\\uploads\\category\\dd20e31f-ad93-40d0-ba14-c6ac985da6ee.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\category\\f6f439e3-bade-40ed-8597-e7c1841b620b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\category\\f6f439e3-bade-40ed-8597-e7c1841b620b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\category\\f8acb86f-5011-485a-9cae-9b8079d5a83b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\category\\f8acb86f-5011-485a-9cae-9b8079d5a83b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\contactbanner\\6c5f6ab4-4f1b-4028-aa59-353063815489.jpg",
+      "PackagePath": "staticwebassets\\uploads\\contactbanner\\6c5f6ab4-4f1b-4028-aa59-353063815489.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\daffa77b-b837-4c33-90d3-000e3da27485.jpg",
+      "PackagePath": "staticwebassets\\uploads\\daffa77b-b837-4c33-90d3-000e3da27485.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\e69faf72-8317-46bc-ab1d-09dbd0fd5b7a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e69faf72-8317-46bc-ab1d-09dbd0fd5b7a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\faqsbanner\\f310b1f7-774b-49ec-a9ac-748929306aff.jpg",
+      "PackagePath": "staticwebassets\\uploads\\faqsbanner\\f310b1f7-774b-49ec-a9ac-748929306aff.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\icons\\22776c08-aeaa-486d-9150-a9a77ce96746.svg",
+      "PackagePath": "staticwebassets\\uploads\\icons\\22776c08-aeaa-486d-9150-a9a77ce96746.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\icons\\465ab206-4ab5-4c01-9d8b-3a9f4259e576.svg",
+      "PackagePath": "staticwebassets\\uploads\\icons\\465ab206-4ab5-4c01-9d8b-3a9f4259e576.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\icons\\5d04b710-e3e7-4d73-a505-b62ea1231f06.svg",
+      "PackagePath": "staticwebassets\\uploads\\icons\\5d04b710-e3e7-4d73-a505-b62ea1231f06.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\icons\\8601aa5a-2f00-4631-8be5-dccbb7200764.jpg",
+      "PackagePath": "staticwebassets\\uploads\\icons\\8601aa5a-2f00-4631-8be5-dccbb7200764.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\icons\\93fd0a91-b177-47e3-a215-10e742aa76a6.jpg",
+      "PackagePath": "staticwebassets\\uploads\\icons\\93fd0a91-b177-47e3-a215-10e742aa76a6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\icons\\a698f090-534a-4298-ac0e-feaf42300e64.png",
+      "PackagePath": "staticwebassets\\uploads\\icons\\a698f090-534a-4298-ac0e-feaf42300e64.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\icons\\abd89f87-e83c-4b9b-bc7a-ddcb54f7e127.svg",
+      "PackagePath": "staticwebassets\\uploads\\icons\\abd89f87-e83c-4b9b-bc7a-ddcb54f7e127.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\icons\\afebf54d-083e-4598-b9fc-74304b453306.jpg",
+      "PackagePath": "staticwebassets\\uploads\\icons\\afebf54d-083e-4598-b9fc-74304b453306.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\icons\\d72cc12a-c55f-43e0-8bea-9e0ae5d1b417.png",
+      "PackagePath": "staticwebassets\\uploads\\icons\\d72cc12a-c55f-43e0-8bea-9e0ae5d1b417.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\icons\\de7a8636-050a-4358-9c0c-ca623cdd4b3c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\icons\\de7a8636-050a-4358-9c0c-ca623cdd4b3c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\icons\\fa69adc3-92a4-42ee-ba67-e5bb70bc4084.svg",
+      "PackagePath": "staticwebassets\\uploads\\icons\\fa69adc3-92a4-42ee-ba67-e5bb70bc4084.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\090c8aa5-c112-4101-a241-ff56e26f5b1c.png",
+      "PackagePath": "staticwebassets\\uploads\\images\\090c8aa5-c112-4101-a241-ff56e26f5b1c.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\200d634e-69a9-49d1-a537-1802a371fd40.jpg",
+      "PackagePath": "staticwebassets\\uploads\\images\\200d634e-69a9-49d1-a537-1802a371fd40.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\3407ff80-21b3-4d02-b89c-9cbe1d794ee5.png",
+      "PackagePath": "staticwebassets\\uploads\\images\\3407ff80-21b3-4d02-b89c-9cbe1d794ee5.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\47b3e8db-7fc2-4725-a039-497dd7456768.png",
+      "PackagePath": "staticwebassets\\uploads\\images\\47b3e8db-7fc2-4725-a039-497dd7456768.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\544ff8b6-c87f-4761-9d8c-164f48e63147.jpg",
+      "PackagePath": "staticwebassets\\uploads\\images\\544ff8b6-c87f-4761-9d8c-164f48e63147.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\81f8e60b-3b5a-472a-bc33-21e66566ab09.png",
+      "PackagePath": "staticwebassets\\uploads\\images\\81f8e60b-3b5a-472a-bc33-21e66566ab09.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\9b999d31-b013-4a86-b507-8c25e6530bef.jpg",
+      "PackagePath": "staticwebassets\\uploads\\images\\9b999d31-b013-4a86-b507-8c25e6530bef.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\a116ed90-c74e-4334-93d1-fab7378500e8.jpg",
+      "PackagePath": "staticwebassets\\uploads\\images\\a116ed90-c74e-4334-93d1-fab7378500e8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\a54d98ca-27d2-4704-ad7a-4b01a39852df.jpg",
+      "PackagePath": "staticwebassets\\uploads\\images\\a54d98ca-27d2-4704-ad7a-4b01a39852df.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\caaf9149-b034-48c9-b8fb-8e9e0c7ecf40.jpg",
+      "PackagePath": "staticwebassets\\uploads\\images\\caaf9149-b034-48c9-b8fb-8e9e0c7ecf40.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\ea867771-9e34-4c09-83b3-8fe9009c37ad.jpg",
+      "PackagePath": "staticwebassets\\uploads\\images\\ea867771-9e34-4c09-83b3-8fe9009c37ad.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\images\\fe2d26b8-4daf-475a-a950-2c70a74a8047.jpg",
+      "PackagePath": "staticwebassets\\uploads\\images\\fe2d26b8-4daf-475a-a950-2c70a74a8047.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\35d8a377-505e-4dc0-a2e5-b1438eea13d6.svg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\35d8a377-505e-4dc0-a2e5-b1438eea13d6.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\37e8aeed-dd0d-431b-8aac-1937c2a45cb2.svg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\37e8aeed-dd0d-431b-8aac-1937c2a45cb2.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\46e619f5-2270-4f34-b786-33546b11ab7d.svg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\46e619f5-2270-4f34-b786-33546b11ab7d.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\615ea50a-db6f-4595-a04f-5dbcd6e744bf.svg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\615ea50a-db6f-4595-a04f-5dbcd6e744bf.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\616e4be9-7c8c-4ccc-a361-ba878f6516ea.svg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\616e4be9-7c8c-4ccc-a361-ba878f6516ea.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\95c4305e-2232-4529-b7d3-829aeba9244e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\95c4305e-2232-4529-b7d3-829aeba9244e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\a8e0421c-2e03-41eb-9cba-c0d2a646319c.svg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\a8e0421c-2e03-41eb-9cba-c0d2a646319c.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\b0048411-c07d-466d-a0b1-fada9301705e.svg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\b0048411-c07d-466d-a0b1-fada9301705e.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\c7ca5a48-92b7-416b-9496-16a239666629.svg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\c7ca5a48-92b7-416b-9496-16a239666629.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\e5af73b6-886c-4d2e-9d5e-e05b90a66816.svg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\e5af73b6-886c-4d2e-9d5e-e05b90a66816.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\e721240c-3a49-41d1-a226-ce2b225fadcd.svg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\e721240c-3a49-41d1-a226-ce2b225fadcd.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\ee95746a-0565-430f-af19-31de487023a7.svg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\ee95746a-0565-430f-af19-31de487023a7.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\intro\\f91634e9-c4f7-4fab-b1e2-452b7d3f605e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\intro\\f91634e9-c4f7-4fab-b1e2-452b7d3f605e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\menubanner\\428da406-55c3-4258-9034-e4dfc7edfdd5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\menubanner\\428da406-55c3-4258-9034-e4dfc7edfdd5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\offerimages\\1e72feff-d0fb-478c-bf86-3f74ce03bebd.jpg",
+      "PackagePath": "staticwebassets\\uploads\\offerimages\\1e72feff-d0fb-478c-bf86-3f74ce03bebd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\offerimages\\331867de-d7ee-43b4-a129-c3d35595ca10.jpg",
+      "PackagePath": "staticwebassets\\uploads\\offerimages\\331867de-d7ee-43b4-a129-c3d35595ca10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\offerimages\\54c0237b-ef7a-45e8-a8a1-b924c257f8a6.jpg",
+      "PackagePath": "staticwebassets\\uploads\\offerimages\\54c0237b-ef7a-45e8-a8a1-b924c257f8a6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\offerimages\\c6ca3406-ec4a-42cf-980b-8cd81c6b035d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\offerimages\\c6ca3406-ec4a-42cf-980b-8cd81c6b035d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\offerimages\\d2e8c017-2109-487c-9538-a555f7cd0033.jpg",
+      "PackagePath": "staticwebassets\\uploads\\offerimages\\d2e8c017-2109-487c-9538-a555f7cd0033.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\offerimages\\ea83fe16-1bb1-4562-bd8d-0900c4091cd0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\offerimages\\ea83fe16-1bb1-4562-bd8d-0900c4091cd0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\007bc5ff-5151-49df-a72f-0cbb53b7cb48.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\007bc5ff-5151-49df-a72f-0cbb53b7cb48.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\04a4c9f6-00bd-411e-9400-f7799c14d7ae.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\04a4c9f6-00bd-411e-9400-f7799c14d7ae.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\053c1e07-91f5-4221-bb2c-036cba100e53.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\053c1e07-91f5-4221-bb2c-036cba100e53.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\075d0338-9152-43f4-aca1-82082ca4ce7b.png",
+      "PackagePath": "staticwebassets\\uploads\\products\\075d0338-9152-43f4-aca1-82082ca4ce7b.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\090f8fc3-66b1-4ab5-8ff2-1793a406b621.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\090f8fc3-66b1-4ab5-8ff2-1793a406b621.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\09be7f76-af6d-47c6-83e7-7a39ba76fdf7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\09be7f76-af6d-47c6-83e7-7a39ba76fdf7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\0bb7cc11-43e3-4d41-b925-d16eb50a509c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\0bb7cc11-43e3-4d41-b925-d16eb50a509c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\0c9fdc63-ae8c-4041-b75d-b899b979f194.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\0c9fdc63-ae8c-4041-b75d-b899b979f194.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\0d229dc1-9461-4119-b3d9-a8a865b39657.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\0d229dc1-9461-4119-b3d9-a8a865b39657.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\10d47dd8-3cae-45a9-a0c7-e141b653cd4f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\10d47dd8-3cae-45a9-a0c7-e141b653cd4f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\12d4a3d7-d332-448a-9397-b5ac26610302.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\12d4a3d7-d332-448a-9397-b5ac26610302.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\12ee586c-4679-4632-a098-c8ceb1f05e0b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\12ee586c-4679-4632-a098-c8ceb1f05e0b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\144123e2-3641-4edd-9f01-99ecdb769945.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\144123e2-3641-4edd-9f01-99ecdb769945.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\162b732d-9458-48a5-a228-18c12b99feb7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\162b732d-9458-48a5-a228-18c12b99feb7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\18d4c34a-9101-44c7-b6c6-261591016c1c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\18d4c34a-9101-44c7-b6c6-261591016c1c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\1ae40cce-614e-4ab4-a265-69f83216f2ea.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\1ae40cce-614e-4ab4-a265-69f83216f2ea.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\1b3a77b4-1d41-4401-9b8d-cf38da626a2a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\1b3a77b4-1d41-4401-9b8d-cf38da626a2a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\1b42df0d-4792-4bac-9071-ca296d682a57.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\1b42df0d-4792-4bac-9071-ca296d682a57.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\1d2dda73-137a-457a-8694-5150075d1829.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\1d2dda73-137a-457a-8694-5150075d1829.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\1dbf0486-6e4c-44c8-b993-67f1db3badf7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\1dbf0486-6e4c-44c8-b993-67f1db3badf7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\21104d72-9f5a-4f9e-81eb-fd2a5f27b0b8.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\21104d72-9f5a-4f9e-81eb-fd2a5f27b0b8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\2302d030-d8a0-4334-9253-2209d0e9ed2e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\2302d030-d8a0-4334-9253-2209d0e9ed2e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\23db7335-a460-40f5-816b-8d882e172095.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\23db7335-a460-40f5-816b-8d882e172095.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\24aeeb6a-9947-47a1-a40f-173922c829d2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\24aeeb6a-9947-47a1-a40f-173922c829d2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\25c19a65-950c-4f5c-bc16-d3202ae8dc4a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\25c19a65-950c-4f5c-bc16-d3202ae8dc4a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\265cce51-1167-4344-a648-655ab3e8b0b5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\265cce51-1167-4344-a648-655ab3e8b0b5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\270df098-fbaf-44d4-8866-4885f5444133.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\270df098-fbaf-44d4-8866-4885f5444133.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\2793bf75-9760-4fe2-b660-2bdab024e039.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\2793bf75-9760-4fe2-b660-2bdab024e039.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\2899899d-521a-4ade-8391-5f59255203d6.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\2899899d-521a-4ade-8391-5f59255203d6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\2b73569c-0e6a-4049-9e7b-66b2a273db95.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\2b73569c-0e6a-4049-9e7b-66b2a273db95.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\2bb06beb-7eae-40b1-8b19-0337f4a5afd7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\2bb06beb-7eae-40b1-8b19-0337f4a5afd7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\2e3beae6-de76-48c7-8e76-1ccab3bc45d1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\2e3beae6-de76-48c7-8e76-1ccab3bc45d1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\3082ed62-2c31-4394-ab50-e3f16a5923bf.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\3082ed62-2c31-4394-ab50-e3f16a5923bf.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\37846cc1-0ddb-4625-9a71-8cc85ffd1a75.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\37846cc1-0ddb-4625-9a71-8cc85ffd1a75.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\37a62214-601d-4fff-98bb-cd37f2b55daf.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\37a62214-601d-4fff-98bb-cd37f2b55daf.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\38013923-a8d6-4bcf-9f3a-9341d6b072df.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\38013923-a8d6-4bcf-9f3a-9341d6b072df.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\3964f8a7-b020-499c-83fe-55896b263649.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\3964f8a7-b020-499c-83fe-55896b263649.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\39fd995c-4877-4f14-b199-b7705edb5f5d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\39fd995c-4877-4f14-b199-b7705edb5f5d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\3a0df2b9-5db4-49a4-92a4-207884e04db3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\3a0df2b9-5db4-49a4-92a4-207884e04db3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\3aeaeda8-f509-4a6b-944f-6d5cf5ad259c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\3aeaeda8-f509-4a6b-944f-6d5cf5ad259c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\3c1f1db4-990a-4cd7-8c66-6c202ef614ae.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\3c1f1db4-990a-4cd7-8c66-6c202ef614ae.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\3d9d0d75-ca45-4cb7-9cea-52d05e66f89c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\3d9d0d75-ca45-4cb7-9cea-52d05e66f89c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\4066c47a-69f8-4573-9b24-b5b2b8fb2aca.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\4066c47a-69f8-4573-9b24-b5b2b8fb2aca.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\42d9e459-d210-446d-868b-5dee63cadd2d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\42d9e459-d210-446d-868b-5dee63cadd2d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\42dd07e7-b790-4ef8-9acc-85fc4cdc4c80.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\42dd07e7-b790-4ef8-9acc-85fc4cdc4c80.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\431560c6-9575-4f9f-a6cd-748c8bcb8613.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\431560c6-9575-4f9f-a6cd-748c8bcb8613.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\45ef770f-673e-4497-8634-289f21a9bf87.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\45ef770f-673e-4497-8634-289f21a9bf87.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\494f1d25-49e0-482c-beb8-74afb48eabc0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\494f1d25-49e0-482c-beb8-74afb48eabc0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\4971cb1a-508d-4fa5-a169-81c11215a7e5.png",
+      "PackagePath": "staticwebassets\\uploads\\products\\4971cb1a-508d-4fa5-a169-81c11215a7e5.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\49e22769-4f17-4b94-8b9a-fd63b163c251.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\49e22769-4f17-4b94-8b9a-fd63b163c251.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\4a7cdc50-0a3f-4f66-bceb-17dc31b97e24.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\4a7cdc50-0a3f-4f66-bceb-17dc31b97e24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\4b4fcfe8-4c81-4dbb-aa9a-8fdf3673030a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\4b4fcfe8-4c81-4dbb-aa9a-8fdf3673030a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\4c4e9846-3b0c-4258-b417-d5078a8fd947.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\4c4e9846-3b0c-4258-b417-d5078a8fd947.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\4c636ee8-36fb-4893-bc71-bc8c8ebfe3ae.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\4c636ee8-36fb-4893-bc71-bc8c8ebfe3ae.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\4e682c34-f0ad-4d85-8094-d2ad601172c9.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\4e682c34-f0ad-4d85-8094-d2ad601172c9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\4e8a82b2-abaf-4394-b736-a145c77006bb.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\4e8a82b2-abaf-4394-b736-a145c77006bb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\52bf2657-3aee-4221-ac19-f425b9130c01.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\52bf2657-3aee-4221-ac19-f425b9130c01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\565c82a0-8b7f-4f8f-8008-30748ebb890e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\565c82a0-8b7f-4f8f-8008-30748ebb890e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\56c4de31-589c-4955-bf71-6e7be90b07f8.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\56c4de31-589c-4955-bf71-6e7be90b07f8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\59b067f7-6a9c-40d2-80d0-706238dd957e.png",
+      "PackagePath": "staticwebassets\\uploads\\products\\59b067f7-6a9c-40d2-80d0-706238dd957e.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\5a1a8cb6-f53d-4a19-9062-c3d6fc139d86.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\5a1a8cb6-f53d-4a19-9062-c3d6fc139d86.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\5df0252c-8a1b-4ac7-a39f-fe770aa0b7bc.png",
+      "PackagePath": "staticwebassets\\uploads\\products\\5df0252c-8a1b-4ac7-a39f-fe770aa0b7bc.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\6039e196-838c-42f5-897b-fc105305000e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\6039e196-838c-42f5-897b-fc105305000e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\60d24454-d393-48bc-bc0d-5602078bea30.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\60d24454-d393-48bc-bc0d-5602078bea30.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\6200c646-465c-430c-8a82-d5b3f92085b8.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\6200c646-465c-430c-8a82-d5b3f92085b8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\650b79c1-29b7-4c18-a36b-fb40de1d750b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\650b79c1-29b7-4c18-a36b-fb40de1d750b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\655b9d89-dcb7-4417-99ba-8c232cf247aa.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\655b9d89-dcb7-4417-99ba-8c232cf247aa.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\6568836e-9d75-447c-a491-03e8b6afed92.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\6568836e-9d75-447c-a491-03e8b6afed92.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\664704cb-554b-4a9e-8733-b77daa6f3fd0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\664704cb-554b-4a9e-8733-b77daa6f3fd0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\66b0d4d8-22db-46dc-9d69-4cfd915d41a8.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\66b0d4d8-22db-46dc-9d69-4cfd915d41a8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\66dd3317-e3f9-429c-ac56-e6f71a9c804e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\66dd3317-e3f9-429c-ac56-e6f71a9c804e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\67b6ee8a-bf86-448c-9611-3274c9921cd1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\67b6ee8a-bf86-448c-9611-3274c9921cd1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\6a92adbf-823f-470c-b820-c416c4aebf94.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\6a92adbf-823f-470c-b820-c416c4aebf94.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\6c7dd844-31e3-405f-b6e9-16d46fb2194b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\6c7dd844-31e3-405f-b6e9-16d46fb2194b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\6cef5d3d-8f85-434e-896b-15e04bc755b2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\6cef5d3d-8f85-434e-896b-15e04bc755b2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\6f544273-fcc8-45fb-ac9f-b448a0e1da7c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\6f544273-fcc8-45fb-ac9f-b448a0e1da7c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\703a4241-3462-4ca6-8702-44814a1fc47b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\703a4241-3462-4ca6-8702-44814a1fc47b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\717f3364-1eff-4cf7-b9a6-3759a8f9d3ee.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\717f3364-1eff-4cf7-b9a6-3759a8f9d3ee.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\75480e5a-d8ab-4881-b797-2bf2ab132d81.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\75480e5a-d8ab-4881-b797-2bf2ab132d81.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\75ced25c-22f1-494b-ba16-7d9966b79835.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\75ced25c-22f1-494b-ba16-7d9966b79835.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\7740a388-94ce-47d2-a195-ff1915fbf0c6.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\7740a388-94ce-47d2-a195-ff1915fbf0c6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\7bfcf858-1d93-497e-914a-7a20c9206d7f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\7bfcf858-1d93-497e-914a-7a20c9206d7f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\803bfc1e-5910-4438-b455-2863f2cf2dc4.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\803bfc1e-5910-4438-b455-2863f2cf2dc4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\80ad0c36-e6b6-4158-9e24-cfa5647ec382.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\80ad0c36-e6b6-4158-9e24-cfa5647ec382.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\81675621-4197-458d-8614-f6c6ed98d1e5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\81675621-4197-458d-8614-f6c6ed98d1e5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\84b22c94-df16-4379-9ace-3c042d17f153.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\84b22c94-df16-4379-9ace-3c042d17f153.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\85be2c48-17e6-4c7d-9d68-fb2e3b8348ad.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\85be2c48-17e6-4c7d-9d68-fb2e3b8348ad.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\86a6c8c4-b618-47ea-a554-db25bf87a62c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\86a6c8c4-b618-47ea-a554-db25bf87a62c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\880693af-f0d8-4d18-941f-36c4a423c2b9.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\880693af-f0d8-4d18-941f-36c4a423c2b9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\884d9099-6ecd-4853-a0d1-8f249638fb1e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\884d9099-6ecd-4853-a0d1-8f249638fb1e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\8a477d45-4d5c-473d-9501-392a5a88a69c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\8a477d45-4d5c-473d-9501-392a5a88a69c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\8bb5fad0-7093-4755-9a7d-324903776624.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\8bb5fad0-7093-4755-9a7d-324903776624.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\8c3dc539-0127-49eb-8824-4a19ffcada5e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\8c3dc539-0127-49eb-8824-4a19ffcada5e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\8de4b121-1f96-4ef9-8a26-fddefc54db2b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\8de4b121-1f96-4ef9-8a26-fddefc54db2b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\8f0be323-246e-481b-a8ab-d7a34e0324f9.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\8f0be323-246e-481b-a8ab-d7a34e0324f9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\92f60e9f-667b-43ca-ae07-7773b3bfdfd5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\92f60e9f-667b-43ca-ae07-7773b3bfdfd5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\95cef6a4-8b72-471e-8b21-0e35b5fd0087.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\95cef6a4-8b72-471e-8b21-0e35b5fd0087.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\95e9d809-1e63-439c-ba5e-ed07bc8cd350.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\95e9d809-1e63-439c-ba5e-ed07bc8cd350.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\96c35f0b-554d-467f-ac35-e4c6491e0313.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\96c35f0b-554d-467f-ac35-e4c6491e0313.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\9a0f73fa-490c-4701-b188-33994032c61e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\9a0f73fa-490c-4701-b188-33994032c61e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\9cc34e66-44fb-4422-bac4-cdfb0f6513dc.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\9cc34e66-44fb-4422-bac4-cdfb0f6513dc.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\9cea0b2e-2b98-4555-86fb-6531bb0e9e34.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\9cea0b2e-2b98-4555-86fb-6531bb0e9e34.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\9fdb0cce-66f3-4bb7-a843-dbf700a8eca0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\9fdb0cce-66f3-4bb7-a843-dbf700a8eca0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\a37a5805-531f-412b-95f1-80c1aa75f208.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\a37a5805-531f-412b-95f1-80c1aa75f208.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\a4b06506-6c05-414b-8b36-c65661851a6a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\a4b06506-6c05-414b-8b36-c65661851a6a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\a5ca2b02-d97d-42a9-ac18-8542853e0bb6.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\a5ca2b02-d97d-42a9-ac18-8542853e0bb6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\a5e281de-31ed-4571-822e-c8b324174de1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\a5e281de-31ed-4571-822e-c8b324174de1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\a7762e6c-b2bf-442c-b993-8342056a513f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\a7762e6c-b2bf-442c-b993-8342056a513f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\aadb1230-81b6-4c9c-afe8-01af2c2e3bb2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\aadb1230-81b6-4c9c-afe8-01af2c2e3bb2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\adead97a-ac95-42d6-bb90-57e1df16e188.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\adead97a-ac95-42d6-bb90-57e1df16e188.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\aea16655-d7e0-4069-a60c-bd5d535c74b3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\aea16655-d7e0-4069-a60c-bd5d535c74b3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\af4c84ee-5f91-4dcf-a385-20552e6a54be.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\af4c84ee-5f91-4dcf-a385-20552e6a54be.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\b1c98cb2-2bd9-45f5-995e-9b653525bbfb.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\b1c98cb2-2bd9-45f5-995e-9b653525bbfb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\b3850049-268e-44a7-bc35-114cd0fcd071.png",
+      "PackagePath": "staticwebassets\\uploads\\products\\b3850049-268e-44a7-bc35-114cd0fcd071.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\b5116cfe-1d42-4118-9f58-a319caa8583e.png",
+      "PackagePath": "staticwebassets\\uploads\\products\\b5116cfe-1d42-4118-9f58-a319caa8583e.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\b8178ac7-b294-410a-b148-2bfd11ea51f8.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\b8178ac7-b294-410a-b148-2bfd11ea51f8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\bbd0b449-6d1a-465a-a3dd-a8a8fb9870e3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\bbd0b449-6d1a-465a-a3dd-a8a8fb9870e3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\be52f5aa-0bd9-4ec0-8493-ccc970ee193d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\be52f5aa-0bd9-4ec0-8493-ccc970ee193d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\be64b3da-7ca7-4e74-a93f-fa83e827ba31.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\be64b3da-7ca7-4e74-a93f-fa83e827ba31.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\bfa7321d-42a9-45a5-be38-5fb433c53cbd.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\bfa7321d-42a9-45a5-be38-5fb433c53cbd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\bfc7b5c2-8dd9-482b-a990-7131755f2883.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\bfc7b5c2-8dd9-482b-a990-7131755f2883.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\c4665628-adc4-4f71-bb4f-dd1088572f7f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\c4665628-adc4-4f71-bb4f-dd1088572f7f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\c4892236-91f1-43df-98c7-2bbbefbed51c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\c4892236-91f1-43df-98c7-2bbbefbed51c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\c4ce9953-d928-4f3f-b3a3-191cb1228095.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\c4ce9953-d928-4f3f-b3a3-191cb1228095.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\c4dcf7d4-5449-4d50-bab3-88b486176e1c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\c4dcf7d4-5449-4d50-bab3-88b486176e1c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\c727cc13-41a9-4991-808b-6511e464be7c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\c727cc13-41a9-4991-808b-6511e464be7c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\c8d6cf10-5662-4827-961d-2450115163f1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\c8d6cf10-5662-4827-961d-2450115163f1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\c9562915-82e5-478c-9b51-03ad035ad900.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\c9562915-82e5-478c-9b51-03ad035ad900.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\ca6cba70-da01-4d6b-9589-88baf6252603.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\ca6cba70-da01-4d6b-9589-88baf6252603.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\cbb7bff7-bbfc-451d-bd3f-c3363a45f355.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\cbb7bff7-bbfc-451d-bd3f-c3363a45f355.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\cc1aecba-c918-4051-bec6-6275bfb8398d.png",
+      "PackagePath": "staticwebassets\\uploads\\products\\cc1aecba-c918-4051-bec6-6275bfb8398d.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\cc1ee19f-44ef-4c2f-8341-5066a38ffca4.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\cc1ee19f-44ef-4c2f-8341-5066a38ffca4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\cd9db114-c4f1-4f06-a73a-e791bc96ef44.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\cd9db114-c4f1-4f06-a73a-e791bc96ef44.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\cdb809a2-d79d-4bce-8761-6a2fc3371a26.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\cdb809a2-d79d-4bce-8761-6a2fc3371a26.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\d096496f-e2b4-4932-a33e-ab7d7d8da0c7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\d096496f-e2b4-4932-a33e-ab7d7d8da0c7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\d17bdebb-2591-439e-b9a9-5ef6083f1523.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\d17bdebb-2591-439e-b9a9-5ef6083f1523.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\d31d7899-73bf-4651-afd7-3c7b38b8c231.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\d31d7899-73bf-4651-afd7-3c7b38b8c231.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\d5ba1f87-7502-4b34-9b60-8827a462c3df.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\d5ba1f87-7502-4b34-9b60-8827a462c3df.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\d5d069c3-0485-44a7-8a6a-e2803b357b63.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\d5d069c3-0485-44a7-8a6a-e2803b357b63.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\d67806ae-5166-4cd3-a28c-e0fa6ee003a0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\d67806ae-5166-4cd3-a28c-e0fa6ee003a0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\d8179005-c39a-441c-aaab-730524cfc466.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\d8179005-c39a-441c-aaab-730524cfc466.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\d97edf72-bd80-497b-8515-80555eacc521.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\d97edf72-bd80-497b-8515-80555eacc521.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\dc95f917-2475-43b4-a5c7-86f2d32597e5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\dc95f917-2475-43b4-a5c7-86f2d32597e5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\dde94a8a-f44e-4f30-aadf-402c8da62e55.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\dde94a8a-f44e-4f30-aadf-402c8da62e55.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\de4f1973-42c7-47d4-9425-db2441c1a988.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\de4f1973-42c7-47d4-9425-db2441c1a988.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\e0d5eba9-8b2a-4434-ad92-b5202f1856cb.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\e0d5eba9-8b2a-4434-ad92-b5202f1856cb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\e1aec826-f16f-462e-b33d-3784d074219d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\e1aec826-f16f-462e-b33d-3784d074219d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\e311a06f-0ba8-495f-a98b-c80b8dea11b3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\e311a06f-0ba8-495f-a98b-c80b8dea11b3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\e3a7e59d-009d-4dc8-804f-b3cb2961b5ec.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\e3a7e59d-009d-4dc8-804f-b3cb2961b5ec.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\e413329d-d6a5-4159-8715-ca991cbacf54.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\e413329d-d6a5-4159-8715-ca991cbacf54.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\e8ef51a9-5944-4079-beab-fa43152a8c0c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\e8ef51a9-5944-4079-beab-fa43152a8c0c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\e9dc1466-5141-442c-ace5-187c2913ecf0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\e9dc1466-5141-442c-ace5-187c2913ecf0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\ebc3eb35-74a4-4749-93ae-766a57a86d7f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\ebc3eb35-74a4-4749-93ae-766a57a86d7f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\ebf122f2-e4c0-4d71-a606-e11215f3fd19.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\ebf122f2-e4c0-4d71-a606-e11215f3fd19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\efbe91a5-c155-4c20-9fe6-c99452a280b6.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\efbe91a5-c155-4c20-9fe6-c99452a280b6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\f1b9b5e4-9a58-44ca-8216-fd9106eb72e9.png",
+      "PackagePath": "staticwebassets\\uploads\\products\\f1b9b5e4-9a58-44ca-8216-fd9106eb72e9.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\f29d1732-4e7e-4406-be90-001fb8ac94ed.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\f29d1732-4e7e-4406-be90-001fb8ac94ed.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\f2edc7c9-e869-43d6-bae7-42ad7a9c6061.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\f2edc7c9-e869-43d6-bae7-42ad7a9c6061.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\f3427913-a3d8-493f-8a24-ce0bbf6829b4.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\f3427913-a3d8-493f-8a24-ce0bbf6829b4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\f7e2aad2-6f8d-4303-b73a-e9dfb2712376.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\f7e2aad2-6f8d-4303-b73a-e9dfb2712376.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\f89da026-89fd-4237-a9cd-5cb3ad3a3898.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\f89da026-89fd-4237-a9cd-5cb3ad3a3898.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\products\\fd9a2a50-2f09-4e39-bae3-eb12e220387e.jpg",
+      "PackagePath": "staticwebassets\\uploads\\products\\fd9a2a50-2f09-4e39-bae3-eb12e220387e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\reservationbanner\\b31c9b34-ee97-46c3-848f-1b364970a1e8.jpg",
+      "PackagePath": "staticwebassets\\uploads\\reservationbanner\\b31c9b34-ee97-46c3-848f-1b364970a1e8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\scrollings\\0d2cb485-a685-4f12-bb5e-0e63cc4a0b95_asterisk-icon.svg",
+      "PackagePath": "staticwebassets\\uploads\\scrollings\\0d2cb485-a685-4f12-bb5e-0e63cc4a0b95_asterisk-icon.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\scrollings\\41c4dd1e-b25b-4c86-82fd-51f29fe94be6_asterisk-icon.svg",
+      "PackagePath": "staticwebassets\\uploads\\scrollings\\41c4dd1e-b25b-4c86-82fd-51f29fe94be6_asterisk-icon.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\scrollings\\7000cfe5-ddc1-480d-8f1e-1047711a2a7a_asterisk-icon.svg",
+      "PackagePath": "staticwebassets\\uploads\\scrollings\\7000cfe5-ddc1-480d-8f1e-1047711a2a7a_asterisk-icon.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\scrollings\\9144186e-04f7-4d6f-b704-8ec43be068b2_asterisk-icon.svg",
+      "PackagePath": "staticwebassets\\uploads\\scrollings\\9144186e-04f7-4d6f-b704-8ec43be068b2_asterisk-icon.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\scrollings\\a5ebadd4-cfc9-410a-acf6-a6043e9ae7f8_asterisk-icon.svg",
+      "PackagePath": "staticwebassets\\uploads\\scrollings\\a5ebadd4-cfc9-410a-acf6-a6043e9ae7f8_asterisk-icon.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\scrollings\\aaea2fa5-f8ba-4869-95d2-30ff9230289d_asterisk-icon.svg",
+      "PackagePath": "staticwebassets\\uploads\\scrollings\\aaea2fa5-f8ba-4869-95d2-30ff9230289d_asterisk-icon.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\scrollings\\c8facefb-8df0-42a0-acb5-7a6606eb3b27_asterisk-icon.svg",
+      "PackagePath": "staticwebassets\\uploads\\scrollings\\c8facefb-8df0-42a0-acb5-7a6606eb3b27_asterisk-icon.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\services\\08614392-04d9-4c80-aa2b-f674a4a966ca.svg",
+      "PackagePath": "staticwebassets\\uploads\\services\\08614392-04d9-4c80-aa2b-f674a4a966ca.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\services\\17a64de1-2853-400e-9136-1d8931f0a730.svg",
+      "PackagePath": "staticwebassets\\uploads\\services\\17a64de1-2853-400e-9136-1d8931f0a730.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\services\\4c32357e-dce5-4d2f-bf9b-1734db7237e5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\services\\4c32357e-dce5-4d2f-bf9b-1734db7237e5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\services\\4e33b5c9-fe84-43b9-ad80-769e3ed96d24.svg",
+      "PackagePath": "staticwebassets\\uploads\\services\\4e33b5c9-fe84-43b9-ad80-769e3ed96d24.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\services\\735e2a7c-45c4-4238-9b66-c44e4f8b57bc.svg",
+      "PackagePath": "staticwebassets\\uploads\\services\\735e2a7c-45c4-4238-9b66-c44e4f8b57bc.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\services\\d2ac9e56-35de-463f-972b-b0b6f5cc9b26.svg",
+      "PackagePath": "staticwebassets\\uploads\\services\\d2ac9e56-35de-463f-972b-b0b6f5cc9b26.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\services\\d66bb153-db16-4c22-8a29-bac4129f4e53.svg",
+      "PackagePath": "staticwebassets\\uploads\\services\\d66bb153-db16-4c22-8a29-bac4129f4e53.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\settings\\45ec2092-45a9-482d-9dc2-95d6b9af214a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\settings\\45ec2092-45a9-482d-9dc2-95d6b9af214a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\settings\\86304c8b-48fe-435f-a00d-032f404c2717.jpg",
+      "PackagePath": "staticwebassets\\uploads\\settings\\86304c8b-48fe-435f-a00d-032f404c2717.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\settings\\cd260176-ebc4-4792-8605-a0db591f58d4.jpg",
+      "PackagePath": "staticwebassets\\uploads\\settings\\cd260176-ebc4-4792-8605-a0db591f58d4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\sliders\\d2b04bf5-eb37-452d-b84a-e1a9962e255b_hero-bg.jpg",
+      "PackagePath": "staticwebassets\\uploads\\sliders\\d2b04bf5-eb37-452d-b84a-e1a9962e255b_hero-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\sliders\\ff2583eb-fe0b-41da-9f26-7b499155f65a_hero-bg-2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\sliders\\ff2583eb-fe0b-41da-9f26-7b499155f65a_hero-bg-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\06fdf638-01f7-414d-9044-3e28505eca9a.svg",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\06fdf638-01f7-414d-9044-3e28505eca9a.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\232f7183-813d-4c78-85e9-31e351e6ae8f.svg",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\232f7183-813d-4c78-85e9-31e351e6ae8f.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\3021c966-f3b1-452f-b70f-00a050358c01.svg",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\3021c966-f3b1-452f-b70f-00a050358c01.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\50180b5f-a7b4-48f0-976f-2b2525847309.png",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\50180b5f-a7b4-48f0-976f-2b2525847309.png"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\57b5e168-715a-4aea-bbee-2358fdef8f5a.svg",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\57b5e168-715a-4aea-bbee-2358fdef8f5a.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\622bca59-9d7e-493c-8e26-62818e433a79.svg",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\622bca59-9d7e-493c-8e26-62818e433a79.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\6a6724b7-85a1-4efe-b36c-874883e3744b.svg",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\6a6724b7-85a1-4efe-b36c-874883e3744b.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\721527c9-934e-41ca-9bf4-fb84c7b96410.jpg",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\721527c9-934e-41ca-9bf4-fb84c7b96410.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\7654d1c5-8320-4ae2-98e5-bc4b028e8cba.svg",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\7654d1c5-8320-4ae2-98e5-bc4b028e8cba.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\ecbf0b49-1f8d-452c-a472-732dfd66af62.svg",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\ecbf0b49-1f8d-452c-a472-732dfd66af62.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\f303616b-653f-4001-a85a-71dbf8554598.svg",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\f303616b-653f-4001-a85a-71dbf8554598.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\storyicons\\f427cd4c-8d3e-4222-b7f8-97bcaa024a8b.svg",
+      "PackagePath": "staticwebassets\\uploads\\storyicons\\f427cd4c-8d3e-4222-b7f8-97bcaa024a8b.svg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\team\\06f7f2d1-d89c-43bc-a21a-804a5739ae8a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\team\\06f7f2d1-d89c-43bc-a21a-804a5739ae8a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\team\\2b3c12c1-38c5-4656-9fed-f9ed9d6672ae.jpg",
+      "PackagePath": "staticwebassets\\uploads\\team\\2b3c12c1-38c5-4656-9fed-f9ed9d6672ae.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\team\\51c5619a-2a28-41fb-bd0d-f841ecd1e9dd.jpg",
+      "PackagePath": "staticwebassets\\uploads\\team\\51c5619a-2a28-41fb-bd0d-f841ecd1e9dd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\team\\5c4f6436-f889-4ad4-a177-69cce627d724.jpg",
+      "PackagePath": "staticwebassets\\uploads\\team\\5c4f6436-f889-4ad4-a177-69cce627d724.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\team\\6526cc8b-820c-46d2-b065-30c046d73623.jpg",
+      "PackagePath": "staticwebassets\\uploads\\team\\6526cc8b-820c-46d2-b065-30c046d73623.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\team\\8f4ae753-5419-477b-8868-85ed453aa88f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\team\\8f4ae753-5419-477b-8868-85ed453aa88f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\team\\dd832474-9694-4164-99c5-42d07cc9cd30.jpg",
+      "PackagePath": "staticwebassets\\uploads\\team\\dd832474-9694-4164-99c5-42d07cc9cd30.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\teambanner\\9f27e1a4-0139-4015-a763-3e5470677c32.jpg",
+      "PackagePath": "staticwebassets\\uploads\\teambanner\\9f27e1a4-0139-4015-a763-3e5470677c32.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\1038b89f-3b3d-4849-9dcf-c661681ddc2a.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\1038b89f-3b3d-4849-9dcf-c661681ddc2a.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\2bc6df63-6cd4-4455-8d54-918ba4d663b9.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\2bc6df63-6cd4-4455-8d54-918ba4d663b9.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\31ed6183-666f-49b1-842c-7bce09c85b92.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\31ed6183-666f-49b1-842c-7bce09c85b92.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\38242671-0dc5-4885-a02a-5b1de83e913c.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\38242671-0dc5-4885-a02a-5b1de83e913c.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\4e64f422-3535-4d3e-82f2-70c3cccbaeb9.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\4e64f422-3535-4d3e-82f2-70c3cccbaeb9.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\5314a709-439f-4770-91e8-48d05d8bc7cf.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\5314a709-439f-4770-91e8-48d05d8bc7cf.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\7146720d-a176-41f4-a2c4-27c0fc58b2c2.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\7146720d-a176-41f4-a2c4-27c0fc58b2c2.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\72e48811-70e7-4b3c-9b66-ca47bbcc7cc1.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\72e48811-70e7-4b3c-9b66-ca47bbcc7cc1.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\850c872f-7c5e-4f55-8248-663abf041123.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\850c872f-7c5e-4f55-8248-663abf041123.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\95b2b287-37fd-477f-852e-71f4d0182efa.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\95b2b287-37fd-477f-852e-71f4d0182efa.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\ab35374d-866b-41b0-8274-8af10e6de174.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\ab35374d-866b-41b0-8274-8af10e6de174.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\ab801e15-185a-48f9-a318-5a35236cd4ed.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\ab801e15-185a-48f9-a318-5a35236cd4ed.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\b2946900-0b7c-41dd-9c15-69e4b5bef4cc.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\b2946900-0b7c-41dd-9c15-69e4b5bef4cc.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\b3bda5b3-f6ce-4280-bf22-83836456a2d6.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\b3bda5b3-f6ce-4280-bf22-83836456a2d6.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\ccc45b31-20ca-4a0d-99c3-f3eeedb48b90.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\ccc45b31-20ca-4a0d-99c3-f3eeedb48b90.mp4"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\Salammmmm\\Additional-functionality\\FinalProject.MVC\\FinalProjectMvc\\FinalProjectMvc\\wwwroot\\uploads\\videos\\e5c27db0-3d2a-45af-83fd-a7867439ab53.mp4",
+      "PackagePath": "staticwebassets\\uploads\\videos\\e5c27db0-3d2a-45af-83fd-a7867439ab53.mp4"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FinalProjectMvc.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FinalProjectMvc.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.FinalProjectMvc.props",
+      "PackagePath": "build\\FinalProjectMvc.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.FinalProjectMvc.props",
+      "PackagePath": "buildMultiTargeting\\FinalProjectMvc.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.FinalProjectMvc.props",
+      "PackagePath": "buildTransitive\\FinalProjectMvc.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

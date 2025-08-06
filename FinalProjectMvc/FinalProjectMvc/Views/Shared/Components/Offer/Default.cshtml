@@ -1,0 +1,94 @@
+﻿@model FinalProjectMvc.ViewModels.Admin.OurOffer.OurOfferVM
+
+@{
+    var hasValidImages = Model.OfferImages != null && Model.OfferImages.Any(img =>
+        !string.IsNullOrWhiteSpace(img.MainImageUrl) ||
+        !string.IsNullOrWhiteSpace(img.LeftImageUrl) ||
+        !string.IsNullOrWhiteSpace(img.RightImageUrl));
+
+    var hasItems = Model.OfferItems != null && Model.OfferItems.Any();
+}
+
+@if (hasValidImages || hasItems)
+{
+    <section id="our-offers">
+        <div class="our-offers">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-5">
+                        <div class="our-offers-content">
+                            <div class="section-title">
+                                <h3 class="wow fadeInUp">@Model.Title</h3>
+                                <h2 class="text-anime-style-3" data-cursor="-opaque">@Model.Subtitle</h2>
+                                <p class="wow fadeInUp" data-wow-delay="0.2s">@Model.Description</p>
+                            </div>
+
+                            @if (hasItems)
+                            {
+                                <div class="offers-accordion" id="offer-accordion">
+                                    @foreach (var item in Model.OfferItems)
+                                    {
+                                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.4s">
+                                            <h2 class="accordion-header" id="offersheading@item.Id">
+                                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                        data-bs-target="#offerscollapse@item.Id" aria-expanded="false"
+                                                        aria-controls="offerscollapse@item.Id">
+                                                    @item.Title
+                                                </button>
+                                            </h2>
+                                            <div id="offerscollapse@item.Id" class="accordion-collapse collapse"
+                                                 aria-labelledby="offersheading@item.Id" data-bs-parent="#offer-accordion">
+                                                <div class="accordion-body" style="margin-left: 50px;">
+                                                    <p>@item.Description</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                            }
+                            <div class="offer-button wow fadeInUp" data-wow-delay="1s">
+                                <a style="box-shadow: 0 0 8px 2px rgba(255, 255, 255, 0.8);" asp-controller="Reservation" asp-action="Index"
+                                   class="btn-default">Schedule your event</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    @if (hasValidImages)
+                    {
+                        <div class="col-lg-7">
+                            @foreach (var item in Model.OfferImages)
+                            {
+                                <div class="our-offers-images">
+                                    @if (!string.IsNullOrWhiteSpace(item.MainImageUrl))
+                                    {
+                                        <div class="offer-image">
+                                            <figure class="image-anime">
+                                                <img src="~/uploads/offerimages/@item.MainImageUrl" alt="Main Image">
+                                            </figure>
+                                        </div>
+                                    }
+                                    @if (!string.IsNullOrWhiteSpace(item.LeftImageUrl))
+                                    {
+                                        <div class="offer-circle-image-1">
+                                            <figure class="image-anime">
+                                                <img src="~/uploads/offerimages/@item.LeftImageUrl" alt="Left Image">
+                                            </figure>
+                                        </div>
+                                    }
+                                    @if (!string.IsNullOrWhiteSpace(item.RightImageUrl))
+                                    {
+                                        <div class="offer-circle-image-2">
+                                            <figure class="image-anime">
+                                                <img src="~/uploads/offerimages/@item.RightImageUrl" alt="Right Image">
+                                            </figure>
+                                        </div>
+                                    }
+                                </div>
+                            }
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </section>
+}

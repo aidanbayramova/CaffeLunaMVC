@@ -1,0 +1,64 @@
+﻿@model FinalProjectMvc.Models.Question
+
+@{
+    ViewData["Title"] = "Question Details";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="bg-white border rounded-4 shadow p-5">
+
+                <!-- Başlıq -->
+                <h2 class="mb-4 text-center" style="font-family: 'Georgia', serif; color: #6b4f3b;">
+                     Question Details
+                </h2>
+
+                <!-- Sual Məlumatları -->
+                <div class="mb-4">
+                    <h5 class="text-uppercase text-muted">Question Info</h5>
+                    <p><strong>Question Text:</strong> @Model.Text</p>
+                    <p><strong>Created On:</strong> @Model.CreateDate.ToString("dd MMM yyyy HH:mm")</p>
+                </div>
+
+                <hr class="my-4" />
+
+                <!-- Cavablar -->
+                <div>
+                    <h4 class="mb-3" style="color: #5c3d2e;"> Answers</h4>
+
+                    @if (Model.Answers != null && Model.Answers.Any())
+                    {
+                        <ul class="list-group">
+                            @foreach (var answer in Model.Answers)
+                            {
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fa-solid fa-circle-check text-success me-2"></i>
+                                    @answer.Text
+                                </li>
+                            }
+                        </ul>
+                    }
+                    else
+                    {
+                        <p class="text-muted">No answers assigned to this question yet.</p>
+                    }
+                </div>
+
+                <!-- Düymələr -->
+                <div class="mt-5 text-center">
+                    <a asp-action="Index"
+                       class="btn btn-outline-dark px-4 py-2 rounded-pill"
+                       style="transition: 0.3s;"
+                       onmouseover="this.style.backgroundColor='#5c3d2e'; this.style.color='white';"
+                       onmouseout="this.style.backgroundColor='white'; this.style.color='#5c3d2e';">
+                        ⬅ Back to List
+                    </a>
+
+                  
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,57 @@
+﻿@using FinalProjectMvc.ViewModels.Admin.Answer
+@model AnswerCreateVM
+
+@{
+    ViewData["Title"] = "Create New Answer";
+    Layout = "_Layout"; // və ya Layout = null;
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="bg-light border rounded shadow-sm p-4">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="mb-0" style="font-family: 'Georgia', serif; color: #6b4f3b;">📝 Create New Answer</h2>
+                    <a asp-action="Index" class="btn btn-outline-secondary">
+                        <i class="fas fa-arrow-left me-1"></i> Back to List
+                    </a>
+                </div>
+
+                <form asp-area="Admin" asp-controller="Answer" asp-action="Create" method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <!-- Answer Text -->
+                    <div class="form-group mb-3">
+                        <label asp-for="Text" class="form-label fw-bold"></label>
+                        <textarea asp-for="Text" class="form-control" rows="4" placeholder="Enter the answer text here..."></textarea>
+                        <span asp-validation-for="Text" class="text-danger"></span>
+                    </div>
+
+                    <!-- Select Question -->
+                    <div class="form-group mb-3">
+                        <label asp-for="QuestionId" class="form-label fw-bold"></label>
+                        <select asp-for="QuestionId" class="form-select" asp-items="@(new SelectList(Model.QuestionList, "Id", "Text"))">
+                            <option value="">-- Select a Question --</option>
+                        </select>
+                        <span asp-validation-for="QuestionId" class="text-danger"></span>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="form-group d-flex gap-2">
+                        <button type="submit" class="btn btn-success">
+                            <i class="fas fa-save me-1"></i> Create Answer
+                        </button>
+                        <a asp-action="Index" class="btn btn-secondary">
+                            <i class="fas fa-times me-1"></i> Cancel
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/4.0.0/jquery.validate.unobtrusive.min.js"></script>
+

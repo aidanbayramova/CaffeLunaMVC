@@ -1,0 +1,171 @@
+﻿@{
+    Layout = null;
+}
+
+<link href="~/assets/css/quiz/quiz.css" rel="stylesheet" />
+
+<div class="stars" id="stars"></div>
+
+<div class="container">
+    <div class="quiz-header">
+        <h1 class="quiz-title">Mental Damage Coffee Quiz 🔮</h1>
+        <p class="quiz-subtitle">
+            What type of coffee addiction do you have and how caffeine-dependent are you? We'll also tell you how you can have a mental breakdown in the world of coffee in the future...
+        </p>
+    </div>
+
+    <div id="quiz-container">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <div class="question-card" id="question-card">
+            <div class="question-text" id="question-text"></div>
+            <div class="options-grid" id="options-grid"></div>
+        </div>
+
+        <button class="next-btn" style="cursor:pointer;" id="next-btn" disabled>Next Question</button>
+    </div>
+
+    <div id="result-container" class="hidden">
+        <div class="result-card">
+            <div class="result-emoji" id="result-emoji"></div>
+            <h2 class="result-title" id="result-title"></h2>
+            <p class="result-description" id="result-description"></p>
+            <div class="mystical-prediction" id="mystical-prediction"></div>
+
+            <button class="restart-btn" onclick="restartQuiz()">🔄 Start Again</button>
+            <a class="restart-btn" asp-controller="Menu" asp-action="Index" onclick="restartQuiz()">Go to Menu</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Backend-dən gələn JSON məlumatı
+    const quizData = @Html.Raw(ViewData["QuizData"]);
+
+    const questions = quizData.Questions || [];
+
+    // Sənin verdiyin kofe adları
+    const coffeeNames = [
+        "CAFE AU LAIT",
+        "CAFE CORTADO",
+        "FLAT WHITE",
+        "MOCHA",
+        "MACCHIATO",
+        "CAPPUCCINO",
+        "LATTE",
+        "ESPRESSO",
+        "ICED COFFEE WITH MILK",
+        "VIETNAMESE ICED COFFEE",
+        "AFFOGATO",
+        "ICED CARAMEL MACCHIATO",
+        "COLD BREW",
+        "ICED MOCHA",
+        "ICED LATTE",
+        "ICED AMERICANO"
+    ];
+
+    let currentQuestion = 0;
+    let answers = [];
+    let selectedOption = null;
+
+    function createStars() {
+        const starsContainer = document.getElementById('stars');
+        for (let i = 0; i < 100; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 2 + 's';
+            starsContainer.appendChild(star);
+        }
+    }
+
+    function displayQuestion() {
+        if (currentQuestion >= questions.length) {
+            showResult();
+            return;
+        }
+
+        const question = questions[currentQuestion];
+        document.getElementById('question-text').textContent = question.Text;
+
+        const optionsGrid = document.getElementById('options-grid');
+        optionsGrid.innerHTML = '';
+
+        question.Options.forEach((option, index) => {
+            const optionBtn = document.createElement('button');
+            optionBtn.className = 'option-btn';
+            optionBtn.textContent = option.Text;
+            optionBtn.onclick = () => selectOption(index, optionBtn);
+            optionsGrid.appendChild(optionBtn);
+        });
+
+        updateProgress();
+
+        const nextBtn = document.getElementById('next-btn');
+        nextBtn.disabled = true;
+        selectedOption = null;
+        nextBtn.textContent = (currentQuestion === questions.length - 1) ? 'Show Results' : 'Next Question';
+    }
+
+    function selectOption(index, btnElement) {
+        document.querySelectorAll('.option-btn').forEach(btn => btn.classList.remove('selected'));
+        btnElement.classList.add('selected');
+        selectedOption = index;
+        document.getElementById('next-btn').disabled = false;
+    }
+
+    function nextQuestion() {
+        if (selectedOption === null) {
+            alert('Please select an option!');
+            return;
+        }
+
+        answers.push(selectedOption);
+        currentQuestion++;
+
+        if (currentQuestion < questions.length) {
+            displayQuestion();
+        } else {
+            showResult();
+        }
+    }
+
+    function updateProgress() {
+        const progress = ((currentQuestion + 1) / questions.length) * 100;
+        document.getElementById('progress-fill').style.width = progress + '%';
+    }
+
+    function getRandomCoffeeName() {
+        const index = Math.floor(Math.random() * coffeeNames.length);
+        return coffeeNames[index];
+    }
+
+    function showResult() {
+        const randomCoffee = getRandomCoffeeName();
+
+        document.getElementById('quiz-container').classList.add('hidden');
+        document.getElementById('result-container').classList.remove('hidden');
+
+        document.getElementById('result-emoji').textContent = "☕";
+        document.getElementById('result-title').textContent = randomCoffee;
+        document.getElementById('result-description').textContent = "Enjoy your coffee! ☕";
+        document.getElementById('mystical-prediction').textContent = "Your future is caffeinated and bright!";
+    }
+
+    function restartQuiz() {
+        currentQuestion = 0;
+        answers = [];
+        selectedOption = null;
+        document.getElementById('quiz-container').classList.remove('hidden');
+        document.getElementById('result-container').classList.add('hidden');
+        displayQuestion();
+    }
+
+    document.getElementById('next-btn').addEventListener('click', nextQuestion);
+
+    createStars();
+    displayQuestion();
+</script>

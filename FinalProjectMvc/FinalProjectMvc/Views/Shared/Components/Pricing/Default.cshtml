@@ -1,0 +1,224 @@
+﻿@model PricingVM
+
+<style>
+    .size-options {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 10px;
+    }
+
+        .size-options span {
+            font-weight: 600;
+            color: #d1a374;
+            font-size: 14px;
+            margin-right: 6px;
+        }
+
+    .size-btn {
+        width: 28px;
+        height: 28px;
+        font-size: 13px;
+        border-radius: 50%;
+        border: 1.5px solid #d1a374;
+        background-color: transparent;
+        color: #d1a374;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .size-btn.active {
+            background-color: #f0dab2;
+            color: #222;
+            border-color: #f0dab2;
+        }
+
+        .size-btn:hover {
+            background-color: #d1a37433;
+        }
+</style>
+
+<section id="our-pricing">
+    <div class="container">
+        <div class="row section-row">
+            <div class="col-lg-12">
+                <div class="section-title">
+                    <h3 class="wow fadeInUp">Our pricing</h3>
+                    <h2 class="text-anime-style-3" data-cursor="-opaque">
+                        Savor every moment, without the premium price
+                    </h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="our-pricing-box tab-content" id="pricingtab">
+                    <div class="our-support-nav wow fadeInUp" data-wow-delay="0.2s">
+                        <ul class="nav nav-tabs" id="mvTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="btn-default btn-highlighted active" id="all-tab"
+                                        data-bs-toggle="tab" data-bs-target="#all" type="button" role="tab"
+                                        aria-selected="true">
+                                    All Menu
+                                </button>
+                            </li>
+
+                            @foreach (var category in Model.Categories.Where(c => c.CategoryTypeId != 3))
+                            {
+                                var tabId = category.Name.ToLower().Replace(" ", "-");
+                                <li class="nav-item" role="presentation">
+                                    <button class="btn-default btn-highlighted" id="@tabId-tab"
+                                            data-bs-toggle="tab" data-bs-target="#@tabId" type="button" role="tab"
+                                            aria-selected="false">
+                                        @category.Name
+                                    </button>
+                                </li>
+                            }
+                        </ul>
+                    </div>
+
+                    <!-- ALL TAB -->
+                    <div class="pricing-boxes tab-pane fade show active" id="all" role="tabpanel">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6">
+                                <div style="opacity: 0.5 !important;margin-bottom: 105px;" class="pricing-image">
+                                    <figure class="image-anime">
+                                        <img src="~/assets/images/home/all.jpg" alt="">
+                                    </figure>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                @foreach (var category in Model.Categories.Where(c => c.CategoryTypeId != 3))
+                                {
+                                    var lastProduct = Model.Products
+                                    .Where(p => p.CategoryId == category.Id)
+                                    .OrderByDescending(p => p.Id)
+                                    .FirstOrDefault();
+
+                                    if (lastProduct != null)
+                                    {
+                                        <div style="margin-top: 29px;" class="menu-list-item">
+                                            <div class="menu-list-image">
+                                                <figure>
+                                                    <img src="~/uploads/products/@lastProduct.Image" alt="@lastProduct.Name">
+                                                </figure>
+                                            </div>
+                                            <div class="menu-item-body">
+                                                <div class="menu-item-title">
+                                                    <h3>@lastProduct.Name</h3>
+                                                    <hr>
+                                                    <span class="product-price" data-base="@lastProduct.Price">$@lastProduct.Price</span>
+                                                </div>
+
+                                                @if (lastProduct.Sizes != null && lastProduct.Sizes.Any() && category.CategoryTypeId == 1)
+                                                {
+                                                    <div class="size-options">
+                                                        <span>Size:</span>
+                                                        <button class="size-btn active" data-price="@lastProduct.Price">S</button>
+                                                        <button class="size-btn" data-price="@(lastProduct.Price + 2)">M</button>
+                                                        <button class="size-btn" data-price="@(lastProduct.Price + 4)">L</button>
+                                                    </div>
+                                                }
+
+                                                <div class="menu-item-content">
+                                                    <p style="opacity: 0.5;">@lastProduct.Ingredients</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    }
+                                }
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CATEGORY TABS -->
+                    @foreach (var category in Model.Categories.Where(c => c.CategoryTypeId != 3))
+                    {
+                        var tabId = category.Name.ToLower().Replace(" ", "-");
+                        <div class="pricing-boxes tab-pane fade" id="@tabId" role="tabpanel">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6">
+                                    <div style="opacity: 0.5 !important;margin-bottom: 105px;" class="pricing-image">
+                                        <figure class="image-anime">
+                                            <img src="~/uploads/category/@category.Image" alt="@category.Name">
+                                        </figure>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    @foreach (var product in Model.Products
+                                   .Where(p => p.CategoryId == category.Id)
+                                   .OrderByDescending(p => p.Id)
+                                   .Take(5))
+                                    {
+                                        <div class="our-menu-list">
+                                            <div class="menu-list-item" style="margin-top:40px;">
+                                                <div class="menu-list-image">
+                                                    <figure>
+                                                        <img src="~/uploads/products/@product.Image" alt="@product.Name">
+                                                    </figure>
+                                                </div>
+                                                <div class="menu-item-body">
+                                                    <div class="menu-item-title">
+                                                        <h3>@product.Name</h3>
+                                                        <hr>
+                                                        <span class="product-price" data-base="@product.Price">$@product.Price</span>
+                                                    </div>
+
+                                                    @if (product.Sizes != null && product.Sizes.Any() && category.CategoryTypeId == 1)
+                                                    {
+                                                        <div class="size-options">
+                                                            <span>Size:</span>
+                                                            <button class="size-btn active" data-price="@product.Price">S</button>
+                                                            <button class="size-btn" data-price="@(product.Price + 2)">M</button>
+                                                            <button class="size-btn" data-price="@(product.Price + 4)">L</button>
+                                                        </div>
+                                                    }
+
+                                                    <div class="menu-item-content">
+                                                        <p style="opacity: 0.5;">@product.Ingredients</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    }
+
+                    <div class="section-footer-text wow fadeInUp" data-wow-delay="0.2s">
+                        <p>craving the perfect brew? <a asp-controller="Menu" asp-action="Index">Check out our menu!</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll('.size-options').forEach(group => {
+            const buttons = group.querySelectorAll('.size-btn');
+            const priceSpan = group.closest('.menu-item-body')?.querySelector('.product-price');
+
+            if (!priceSpan) return;
+
+            const basePrice = parseFloat(priceSpan.dataset.base);
+
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    buttons.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const newPrice = parseFloat(btn.getAttribute('data-price'));
+                    priceSpan.textContent = `$${newPrice.toFixed(2)}`;
+                });
+            });
+        });
+    });
+</script>

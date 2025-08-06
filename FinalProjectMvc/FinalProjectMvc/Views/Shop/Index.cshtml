@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "Menu Page";
+}
+
+@section css {
+    <link rel="stylesheet" href="~/assets/css/home/home.css">
+    <link rel="stylesheet" href="~/assets/css/menu/menu.css">
+}
+
+
+
+ <main>
+    <!-- Page Header Start -->
+
+    <section id="blog-banner">
+        <div class="page-header parallaxie">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-12">
+                        <div class="page-header-box">
+                            <h1 class="text-anime-style-3" data-cursor="-opaque">Shop</h1>
+                            <nav class="wow fadeInUp">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">home</a></li>
+                                    <li class="breadcrumb-item active" aria-current="page">our shop</li>
+                                </ol>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Page Header End -->
+    <!-- Scrolling Ticker Section Start -->
+    @await Component.InvokeAsync("Scrolling")
+    <!-- Scrolling Ticker Section End -->
+    <!-- page Menu Section Start -->
+    @await Component.InvokeAsync("Shop")
+    <!-- page Menu Section End -->
+</main>
+
+
+@section scripts {
+    <script src="~/assets/js/home/home.js"></script>
+}

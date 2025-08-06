@@ -1,0 +1,103 @@
+﻿@using FinalProjectMvc.ViewModels.Admin.FaqCategory
+@model FaqSectionVM
+
+@if (Model.FaqCategories != null && Model.FaqCategories.Any(c => c.FaqItems != null && c.FaqItems.Any()))
+{
+    <section id="faqs-section">
+        <div class="page-faqs">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="page-single-sidebar" style="margin-top: 7pc;">
+                            <div class="page-category-list faqs-category-list wow fadeInUp">
+                                <ul>
+                                    @foreach (var category in Model.FaqCategories.Where(c => c.FaqItems != null && c.FaqItems.Any()))
+                                    {
+                                        <li>
+                                            <a href="#@category.Title.ToLower().Replace(" ", "_")">@category.Title</a>
+                                        </li>
+                                    }
+                                </ul>
+                            </div>
+
+                            <div class="sidebar-cta-box wow fadeInUp" data-wow-delay="0.25s">
+                                <div class="sidebar-cta-body">
+                                    <h3>Still have question?</h3>
+                                    <p>
+                                        We're ready to help you to answer any questions,
+                                        please <a href="contact.html">contact us</a>
+                                    </p>
+                                </div>
+
+                                <div class="sidebar-cta-footer">
+                                    <ul>
+                                        <li>
+                                            <a href="https://wa.me/994513153684" target="_blank">
+                                                <img src="~/assets/images/common/icon-phone.svg" alt="">
+                                                @Model.Setting.Phone
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="mailto:info@caffeluna.com">
+                                                <img src="~/assets/images/common/icon-mail.svg" alt="">
+                                                @Model.Setting.Email
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-8">
+                        <div class="page-faqs-category" style="margin-top: 6pc;">
+                            @foreach (var category in Model.FaqCategories.Where(c => c.FaqItems != null && c.FaqItems.Any()))
+                            {
+                                <div class="faq-accordion page-faq-accordion" id="@category.Title.ToLower().Replace(" ", "_")">
+                                    <div class="section-title">
+                                        <h2 class="text-anime-style-3" data-cursor="-opaque">@category.Title</h2>
+                                    </div>
+
+                                    <div class="faq-accordion" id="accordion-@category.Title.Replace(" ", "")">
+                                        @for (int i = 0; i < category.FaqItems.Count; i++)
+                                        {
+                                            var item = category.FaqItems[i];
+                                            var collapseId = $"collapse_{category.Title.Replace(" ", "")}_{i}";
+                                            var headingId = $"heading_{category.Title.Replace(" ", "")}_{i}";
+                                            bool isFirst = i == 0;
+
+                                            <div class="accordion-item wow fadeInUp" data-wow-delay="@(i * 0.2)s">
+                                                <h2 class="accordion-header" id="@headingId">
+                                                    <button class="accordion-button @(isFirst ? "" : "collapsed")" type="button"
+                                                            data-bs-toggle="collapse" data-bs-target="#@collapseId"
+                                                            aria-expanded="@(isFirst.ToString().ToLower())"
+                                                            aria-controls="@collapseId">
+                                                        @item.Question
+                                                    </button>
+                                                </h2>
+                                                <div id="@collapseId" class="accordion-collapse collapse @(isFirst ? "show" : "")"
+                                                     aria-labelledby="@headingId"
+                                                     data-bs-parent="#accordion-@category.Title.Replace(" ", "")">
+                                                    <div class="accordion-body">
+                                                        <p>@item.Answer</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        }
+                                    </div>
+                                </div>
+                            }
+
+                            <div class="text-center mt-5">
+                                <h5 style="color: blanchedalmond;">
+                                    There is love, art and knowledge in every cup you drink.<br />
+                                    We are ready to take you to the world of coffee! Come and taste it!
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+}

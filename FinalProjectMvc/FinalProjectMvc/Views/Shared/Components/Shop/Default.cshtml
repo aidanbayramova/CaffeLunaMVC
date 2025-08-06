@@ -1,0 +1,635 @@
+﻿@using FinalProjectMvc.ViewModels.Admin.Pricing
+@model PricingVM
+
+
+<link href="~/assets/css/blog/blog.css" rel="stylesheet" />
+<style>
+    .products {
+        padding: 8rem 0;
+        background: #121D23;
+        position: relative;
+    }
+
+    .section-title {
+        text-align: center;
+        font-family: 'Playfair Display', serif;
+        font-size: 3.5rem;
+        font-weight: 700;
+        margin-bottom: 4rem;
+        color: var(--primary-light);
+        position: relative;
+    }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: var(--gradient-gold);
+            border-radius: 2px;
+        }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin-bottom: 4rem;
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .product-card {
+        height: 400px;
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+        overflow: hidden;
+        position: relative;
+        color: white;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        transition: all 0.4s ease;
+        border: 1px solid #2a2a2a;
+        cursor: pointer;
+        display: none; /* Initially hide all products */
+    }
+
+        .product-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 80px rgba(201, 165, 129, 0.4);
+            border-color: var(--accent-gold);
+            border-width: 2px;
+        }
+
+        .product-card.visible {
+            display: block;
+        }
+
+    .product-info {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        padding: 20px;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.4), transparent);
+        box-sizing: border-box;
+        color: var(--primary-light);
+    }
+
+    .product-rating {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-bottom: 0.5rem;
+        font-size: 0.9rem;
+        color: #ccc;
+    }
+
+    .rating-stars {
+        color: var(--accent-gold);
+        font-size: 1rem;
+    }
+
+    .product-price {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--accent-gold);
+        margin-bottom: 0.5rem;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+
+    .product-name {
+        font-size: 1.3rem;
+        font-weight: 600;
+        color: var(--primary-light);
+        margin-bottom: 1rem;
+        line-height: 1.3;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    }
+
+    .product-details {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .product-quality {
+        background: rgba(201, 165, 129, 0.9);
+        color: var(--primary-dark);
+        padding: 0.4rem 1rem;
+        border-radius: 25px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        box-shadow: 0 4px 12px rgba(201, 165, 129, 0.3);
+    }
+
+    .wishlist-icon {
+        width: 28px;
+        height: 28px;
+        background: rgba(255, 255, 255, 0.1);
+        border: 2px solid rgba(201, 165, 129, 0.5);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--accent-gold);
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+        position: relative;
+    }
+
+        .wishlist-icon:hover {
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+            transform: scale(1.1);
+        }
+
+        .wishlist-icon.active {
+            background: #ff4757;
+            border-color: #ff4757;
+            color: white;
+        }
+
+        .wishlist-icon::before {
+            content: '♡';
+            transition: all 0.3s ease;
+        }
+
+        .wishlist-icon.active::before {
+            content: '♥';
+        }
+
+    .add-button {
+        background: var(--accent-gold);
+        color: var(--primary-dark);
+        padding: 0.8rem 2rem;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        font-size: 1rem;
+        font-weight: 700;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        box-shadow: 0 6px 20px rgba(201, 165, 129, 0.4);
+        width: 100%;
+    }
+
+        .add-button:hover {
+            background: #d4b896;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(201, 165, 129, 0.6);
+        }
+
+    .features {
+        padding: 8rem 0;
+        background: var(--gradient-dark);
+        color: var(--primary-light);
+    }
+
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 3rem;
+    }
+
+    .feature {
+        text-align: center;
+        padding: 3rem;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(201, 165, 129, 0.2);
+        transition: all 0.4s ease;
+    }
+
+        .feature:hover {
+            transform: translateY(-10px);
+            background: rgba(201, 165, 129, 0.1);
+        }
+
+    .feature-icon {
+        width: 120px;
+        height: 120px;
+        margin: 0 auto 2rem;
+        background: var(--gradient-gold);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--primary-dark);
+        font-size: 3rem;
+        font-weight: bold;
+    }
+
+    .feature h3 {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        color: var(--accent-gold);
+    }
+
+    .newsletter {
+        padding: 6rem 0;
+        background: var(--primary-light);
+        text-align: center;
+    }
+
+    .newsletter-content {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .newsletter h2 {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.5rem;
+        color: var(--primary-dark);
+        margin-bottom: 1rem;
+    }
+
+    .newsletter p {
+        font-size: 1.2rem;
+        color: var(--primary-dark);
+        opacity: 0.8;
+        margin-bottom: 3rem;
+    }
+
+    .newsletter-form {
+        display: flex;
+        gap: 1rem;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .newsletter-input {
+        flex: 1;
+        padding: 15px 20px;
+        border: 2px solid var(--accent-gold);
+        border-radius: 30px;
+        font-size: 1rem;
+        outline: none;
+    }
+
+    .newsletter-button {
+        background: var(--gradient-gold);
+        color: var(--primary-dark);
+        padding: 15px 30px;
+        border: none;
+        border-radius: 30px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+        .newsletter-button:hover {
+            transform: scale(1.05);
+        }
+
+    footer {
+        background: var(--gradient-dark);
+        color: var(--primary-light);
+        padding: 4rem 0 2rem;
+    }
+
+    .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 3rem;
+        margin-bottom: 3rem;
+    }
+
+    .footer-section h3 {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+        color: var(--accent-gold);
+    }
+
+    .footer-section p,
+    .footer-section a {
+        color: var(--primary-light);
+        opacity: 0.8;
+        text-decoration: none;
+        margin-bottom: 0.5rem;
+        transition: all 0.3s ease;
+    }
+
+        .footer-section a:hover {
+            color: var(--accent-gold);
+            opacity: 1;
+        }
+
+    .footer-bottom {
+        text-align: center;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(201, 165, 129, 0.2);
+        opacity: 0.6;
+    }
+
+    .more-posts {
+        text-align: center;
+        margin-top: 3rem;
+        padding: 2rem 0;
+    }
+
+    .btn-outline-dark {
+        background: transparent;
+        border: 2px solid var(--accent-gold);
+        color: var(--accent-gold);
+        padding: 15px 40px;
+        border-radius: 30px;
+        font-weight: 600;
+        font-size: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-block;
+    }
+
+        .btn-outline-dark:hover {
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(201, 165, 129, 0.4);
+        }
+
+    /* Responsive Design */
+    media (max-width: 992px) {
+        .product-grid
+
+    {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 800px;
+    }
+
+    }
+
+    media (max-width: 768px) {
+        .nav-links
+
+    {
+        display: none;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    }
+
+    /* Scroll animations */
+    .fade-in {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.6s ease;
+    }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+    .wishlist-notification {
+        position: fixed;
+        top: 100px;
+        right: 20px;
+        background: var(--gradient-gold);
+        color: var(--primary-dark);
+        padding: 15px 25px;
+        border-radius: 10px;
+        font-weight: 600;
+        box-shadow: 0 10px 30px rgba(201, 165, 129, 0.4);
+        transform: translateX(400px);
+        transition: all 0.3s ease;
+        z-index: 1001;
+    }
+
+        .wishlist-notification.show {
+            transform: translateX(0);
+        }
+
+    .wishlist-add.added {
+        color: #ff4757 !important;
+    }
+    keyframes pulse {
+        0%
+
+    {
+        transform: scale(1);
+        color: #ff4d6d;
+    }
+
+    50% {
+        transform: scale(1.3);
+        color: #e63946;
+    }
+
+    100% {
+        transform: scale(1);
+        color: #ff4d6d;
+    }
+
+    }
+
+    .user-icon-btn{
+        width: 48px;
+        height: 48px;
+    }
+    .pulse {
+        animation: pulse 0.4s ease;
+    }
+
+    .basket-icon {
+        margin-left: 8px;
+    }
+
+</style>
+@{
+    var saleProducts = Model.Products.Where(p => p.CategoryTypeName == "Sale").ToList();
+}
+
+@if (saleProducts.Any())
+{
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Special Products</h2>
+
+            <div class="product-grid">
+                @foreach (var item in saleProducts)
+                {
+                    <div class="product-card" data-id="@item.Id" style="background-image: url('uploads/products/@item.Image');">
+                        <div class="product-info cart">
+                            <div class="product-rating">
+                              
+                            </div>
+                            <div class="product-price">@item.Price $</div>
+                            <div class="product-name">@char.ToUpper(item.Name[0])@item.Name.Substring(1)</div>
+
+                            @if (User.Identity.IsAuthenticated)
+                            {
+                                <div class="product-details">
+                                    <span class="product-quality">@item.CategoryName</span>
+                                    <a href="#" class="wishlist-add btn btn-icon btn-outline-body btn-hover-dark hintT-top"
+                                       data-id="@item.Id" data-hint="Add to Wishlist">
+                                        <i class="far fa-heart"></i>
+                                    </a>
+                                </div>
+                                <button class="add-button">Add to Basket</button>
+                            }
+                            else
+                            {
+                                <div class="product-details">
+                                    <span class="product-quality">@item.CategoryName</span>
+                                    <span class="wishlist-icon" onclick="location.href='/account/login'"></span>
+                                </div>
+                                <button class="add-button" onclick="location.href='/account/login'">Add to Basket</button>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+        <div class="more-posts text-center" style="color:wheat" id="loadMoreDiv">
+            <button id="loadMore" class="btn btn-outline-dark">SHOW MORE</button>
+        </div>
+    </section>
+}
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+    let currentlyShown = 0;
+    const productsPerPage = 6;
+
+    $(document).ready(function () {
+        showProducts();
+    });
+
+    function showProducts() {
+        const allProducts = $('.product-card');
+        const totalProducts = allProducts.length;
+
+        for (let i = currentlyShown; i < Math.min(currentlyShown + productsPerPage, totalProducts); i++) {
+            $(allProducts[i]).addClass('visible');
+        }
+
+        currentlyShown += productsPerPage;
+
+        if (currentlyShown >= totalProducts) {
+            $('#loadMoreDiv').hide();
+        }
+    }
+
+    $('#loadMore').click(function () {
+        showProducts();
+    });
+
+    // Add to basket
+    $(document).on("click", ".add-button", function (e) {
+        e.preventDefault();
+
+        let id = $(this).closest(".product-card").attr("data-id");
+
+        if (!id) {
+            console.error("Məhsul ID-si tapılmadı.");
+            return;
+        }
+
+        $.ajax({
+            url: `/shop/addbasket?id=${id}`,
+            type: "POST",
+            success: function () {
+                console.log("Məhsul səbətə əlavə olundu ✅");
+                showWishlistNotification("Product added to cart!");
+            },
+            error: function (xhr) {
+                if (xhr.status === 401) {
+                    window.location.href = "/account/login";
+                } else {
+                    console.error("Xəta baş verdi:", xhr.status, xhr.responseText);
+                }
+            }
+        });
+    });
+
+    // Wishlist click
+    $(document).on("click", ".wishlist-add", function (e) {
+        e.preventDefault();
+
+        let $this = $(this);
+        let id = $this.data("id");
+
+        if ($this.hasClass("added")) {
+            showWishlistNotification("This product is already in your wishlist!");
+            return;
+        }
+
+        $.ajax({
+            url: `/shop/addwishlist?id=${id}`,
+            type: "POST",
+            success: function (res) {
+                $(".wishlist-count").text(res);
+                $this.addClass("added"); // qırmızıya çevir
+                showWishlistNotification("Product added to wishlist!");
+            },
+            error: function (err) {
+                console.log("Wishlist error:", err);
+            }
+        });
+    });
+
+    function showWishlistNotification(message) {
+        let notification = document.createElement("div");
+        notification.className = "wishlist-notification show";
+        notification.innerText = message;
+        document.body.appendChild(notification);
+
+        setTimeout(() => {
+            notification.classList.remove("show");
+            setTimeout(() => {
+                notification.remove();
+            }, 300);
+        }, 2000);
+    }
+
+        document.querySelectorAll('.wishlist-add').forEach(button => {
+        button.addEventListener('click', function (e) {
+            e.preventDefault();
+            const icon = this.querySelector('i');
+
+            // İkonu dəyiş
+            if (icon.classList.contains('far')) {
+                icon.classList.remove('far');
+                icon.classList.add('fas', 'pulse');
+                // Tooltip dəyiş
+                this.dataset.hint = "Added!";
+            } else {
+                icon.classList.remove('fas', 'pulse');
+                icon.classList.add('far');
+                this.dataset.hint = "Add to Wishlist";
+            }
+
+            // Burada AJAX ilə serverə göndərə bilərsən
+        });
+    });
+
+</script>

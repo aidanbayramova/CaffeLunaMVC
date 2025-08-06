@@ -1,0 +1,92 @@
+﻿@using FinalProjectMvc.ViewModels.Admin.Pricing
+@model PricingVM
+
+<section id="menu">
+    <div class="menu-container">
+        <div style="margin-top: -10px;" class="filter-controls">
+            <select id="categoryFilter" class="category-filter">
+                <option value="all">ALL CATEGORIES</option>
+                @foreach (var item in Model.Categories.Where(c => c.CategoryTypeId != 3))
+                {
+                    <option value="@item.Name.ToLower().Replace(" ", "-")">@item.Name.ToUpper()</option>
+                }
+            </select>
+
+            <select id="priceSort" class="price-sort">
+                <option value="default">SORT BY</option>
+                <option value="price-low">PRICE: LOW TO HIGH</option>
+                <option value="price-high">PRICE: HIGH TO LOW</option>
+                <option value="name-az">NAME: A TO Z</option>
+                <option value="name-za">NAME: Z TO A</option>
+            </select>
+        </div>
+
+        @foreach (var category in Model.Categories.Where(c => c.CategoryTypeId != 3))
+        {
+            var sectionId = category.Name.ToLower().Replace(" ", "-");
+
+            <section class="menu-section" data-category="@sectionId">
+                <div class="section-header">
+                    <div class="brand-script">CAFFE LUNA</div>
+                    <h2 class="section-title" style="font-family: 'Playfair Display', serif;">
+                        OUR @category.Name.ToUpper()
+                    </h2>
+                </div>
+
+                <div class="menu-layout">
+                    <div class="menu-image left" style="margin-top: -25px;">
+                        <img src="~/uploads/category/@category.Image"
+                             alt="@category.Name"
+                             style="width: 630px; height: 1140px; object-fit: cover; opacity: 0.5; transition: all 0.9s ease;" />
+                    </div>
+
+                    <div class="menu-items right">
+                        @foreach (var product in Model.Products
+                       .Where(p => p.CategoryId == category.Id)
+                       .OrderByDescending(p => p.Id))
+                        {
+                            <div class="menu-item" data-base-price="@product.Price" data-name="@product.Name.ToLower()">
+                                <div class="item-info">
+                                    <h3 class="item-name">@product.Name.ToUpper()</h3>
+                                    <p class="item-description">@product.Ingredients</p>
+
+                                    @if (product.Sizes != null && product.Sizes.Any() && category.CategoryTypeId == 1)
+                                    {
+                                        <div class="size-options">
+                                            @{
+                                                var basePrice = product.Price;
+                                            }
+                                            <button class="size-btn active" data-price="@basePrice">S</button>
+                                            <button class="size-btn" data-price="@(basePrice + 2)">M</button>
+                                            <button class="size-btn" data-price="@(basePrice + 4)">L</button>
+                                        </div>
+                                    }
+                                </div>
+                                <div class="item-price">$@product.Price</div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </section>
+        }
+    </div>
+</section>
+
+<div class="section-footer-text fadeInUp" style="
+    margin: 0 auto;
+    max-width: 900px;
+    text-align: center;
+    padding: 2rem 2.5rem;
+    background-color: rgba(18, 29, 35, 0.85);
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    font-family: 'Georgia', serif;
+    margin-bottom: 4pc;
+">
+    <p style="font-size: 1.3rem; color: #ffffff; margin: 0;">
+        Haven't found your favorite coffee yet?
+        <a href="/Quiz/Index" style="color: #cba27c; font-weight: bold; text-decoration: none;">
+            Let's discover the coffee that suits you best together!
+        </a>
+    </p>
+</div>

@@ -1,0 +1,335 @@
+﻿@using FinalProjectMvc.ViewModels.UI.Basket
+@model List<BasketDetailVM>
+
+@{
+    decimal grandTotal = Model.Sum(m => m.Total);
+}
+
+@section css {
+    <link rel="stylesheet" href="~/assets/css/home/home.css" />
+    <link rel="stylesheet" href="~/assets/css/menu/menu.css" />
+    <style>
+        :root {
+            --primary-dark: #121D23;
+            --primary-light: #ffffff;
+            --accent-gold: #c9a581;
+        }
+
+        #basket-main-area {
+            background: var(--primary-dark);
+            padding: 6rem 0;
+            color: var(--primary-light);
+        }
+
+        .cart-form {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 20px;
+            padding: 2rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(201, 165, 129, 0.1);
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+        }
+
+        .cart-table {
+            width: 100%;
+            border-collapse: collapse;
+            color: var(--primary-light);
+            margin-bottom: 3rem;
+        }
+
+            .cart-table th, .cart-table td {
+                padding: 1rem;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                text-align: left;
+            }
+
+            .cart-table th {
+                color: var(--accent-gold);
+                font-weight: 600;
+                font-size: 1.1rem;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+
+        .product-thumbnail img {
+            width: 80px;
+            border-radius: 10px;
+            border: 1px solid #444;
+        }
+
+        .product-name {
+            font-weight: 600;
+            color: var(--accent-gold);
+            font-size: 1.1rem;
+        }
+
+        .product-price, .product-total {
+            font-size: 1.2rem;
+            color: var(--accent-gold);
+            font-weight: 600;
+        }
+
+        .quantity-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            justify-content: center;
+        }
+
+        .qty-btn {
+            background: var(--accent-gold);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: var(--primary-dark);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+            .qty-btn:hover {
+                background: #d4b896;
+            }
+
+        .input-qty {
+            width: 40px;
+            text-align: center;
+            background: transparent;
+            border: 1px solid var(--accent-gold);
+            color: var(--primary-light);
+            border-radius: 6px;
+        }
+
+        .remove-item {
+            color: #ff4757;
+            border: none;
+            font-size: 1.2rem;
+            padding: 4px 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+            .remove-item:hover {
+            }
+
+        .continue-shopping-btn {
+            background: transparent;
+            border: 2px solid var(--accent-gold);
+            color: var(--accent-gold);
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+            .continue-shopping-btn:hover {
+                background: var(--accent-gold);
+                color: var(--primary-dark);
+                transform: translateY(-3px);
+            }
+
+        .cart-totals {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid rgba(201, 165, 129, 0.2);
+            color: var(--primary-light);
+            text-align: right;
+            margin-top: 4pc;
+        }
+
+            .cart-totals .title {
+                font-size: 1.8rem;
+                margin-bottom: 1rem;
+                color: var(--accent-gold);
+            }
+
+            .cart-totals .amount {
+                color: var(--accent-gold);
+                font-size: 1.5rem;
+                font-weight: 700;
+            }
+
+        .checkout-btn {
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+            padding: 12px 30px;
+            border: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+            .checkout-btn:hover {
+                background: #d4b896;
+                transform: translateY(-2px);
+            }
+
+        .empty-basket {
+            color: var(--primary-light);
+            text-align: center;
+            padding: 4rem 0;
+        }
+
+        .basket-icon {
+            margin-left: 8px;
+        }
+    </style>
+}
+
+<main>
+
+    <section id="blog-banner">
+        <div class="page-header parallaxie">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-12">
+                        <div class="page-header-box">
+                            <h1 class="text-anime-style-3" data-cursor="-opaque">Basket</h1>
+                            <nav class="wow fadeInUp">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">shop</a></li>
+                                    <li class="breadcrumb-item active" aria-current="page">basket</li>
+                                </ol>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Page Header End -->
+    <!-- Scrolling Ticker Section Start -->
+    @await Component.InvokeAsync("Scrolling")
+    <section id="basket-main-area">
+        <div class="basket-main-size section-padding">
+            <div class="container">
+                <!-- Empty Basket Message -->
+                <style>
+                    .empty-basket {
+                        background: rgba(255, 255, 255, 0.03);
+                        border: 1px solid rgba(201, 165, 129, 0.2);
+                        border-radius: 20px;
+                        padding: 4rem 2rem;
+                        max-width: 600px;
+                        margin: 5rem auto;
+                        text-align: center;
+                        color: var(--primary-light);
+                        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+                        backdrop-filter: blur(10px);
+                        transition: all 0.3s ease;
+                    }
+
+                        .empty-basket h4 {
+                            font-size: 2rem;
+                            font-weight: 600;
+                            color: var(--accent-gold);
+                            margin-bottom: 1.5rem;
+                        }
+
+                        .empty-basket a.btn {
+                            background: transparent;
+                            border: 2px solid var(--accent-gold);
+                            color: var(--accent-gold);
+                            padding: 12px 30px;
+                            border-radius: 30px;
+                            font-weight: 600;
+                            font-size: 1rem;
+                            transition: all 0.3s ease;
+                            text-decoration: none;
+                        }
+
+                            .empty-basket a.btn:hover {
+                                background: var(--accent-gold);
+                                color: var(--primary-dark);
+                                transform: translateY(-3px);
+                            }
+                </style>
+
+                <div id="empty-message" class="empty-basket @(Model.Count == 0 ? "" : "d-none")">
+                    <h4>Your basket is empty.</h4>
+                    <a href="/Shop" class="btn btn-primary mt-3">Go to Shop</a>
+                </div>
+
+                @if (Model.Count > 0)
+                {
+                    <form class="cart-form" action="#">
+                        <table class="cart-table">
+                            <thead>
+                                <tr>
+                                    <th colspan="2">Product</th>
+                                    <th>Price</th>
+                                    <th>Quantity</th>
+                                    <th>Total</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model)
+                                {
+                                    <tr>
+                                        <td class="thumbnail">
+                                            <div class="product-thumbnail">
+                                                <img src="~/uploads/products/@item.Image" alt="@item.Name" />
+                                            </div>
+                                        </td>
+                                        <td class="name">
+                                            <div class="product-name">@item.Name</div>
+                                        </td>
+                                        <td class="price">
+                                            <span class="product-price">$@item.Price.ToString("0.00")</span>
+                                        </td>
+                                        <td class="quantity">
+                                            <div class="quantity-wrapper">
+                                                <button type="button" class="qty-btn minus" onclick="updateQuantity(@item.Id, 'minus')">
+                                                    <i class="fa-solid fa-minus"></i>
+                                                </button>
+                                                <input type="text" class="input-qty" value="@item.Count" readonly />
+                                                <button type="button" class="qty-btn plus" onclick="updateQuantity(@item.Id, 'plus')">
+                                                    <i class="fa-solid fa-plus"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                        <td class="subtotal">
+                                            <span class="product-total">$@item.Total.ToString("0.00")</span>
+                                        </td>
+                                        <td class="remove">
+                                            <button type="button" class="remove-item" onclick="removeItem(@item.Id)">×</button>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+
+                        <div class="cart-actions">
+                            <div class="col-auto">
+                                <a class="continue-shopping-btn" asp-controller="Shop" asp-action="Index">Continue Shopping</a>
+                            </div>
+                        </div>
+                    </form>
+
+                    <div class="cart-totals">
+                        <h2 class="title">Cart totals</h2>
+                        <table>
+                            <tr>
+                                <th>Total</th>
+                                <td><strong><span class="amount">$@grandTotal.ToString("0.00")</span></strong></td>
+                            </tr>
+                        </table>
+                        <a asp-controller="payment" asp-action="CheckOut" class="checkout-btn">Proceed to checkout</a>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+</main>
+
+@section scripts {
+    <script src="~/assets/js/basket/basket.js"></script>
+    <script src="~/assets/js/basket/cart.js"></script>
+    <script src="~/assets/js/home/home.js"></script>
+}
